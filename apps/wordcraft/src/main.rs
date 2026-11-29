@@ -89,6 +89,10 @@ struct App {
 }
 
 impl App {
+    fn before_input(&mut self, ctx: &egui::Context) {
+        embed::before_input(ctx, |out| self.app.frame_input(out));
+    }
+
     /// One frame's logic: what the OS asked, the app, its file dialogs, then the root window's close
     /// path. Without `frame` (a test over no window) the dialogs have no parent window.
     fn logic_pass(&mut self, ctx: &egui::Context, frame: Option<&eframe::Frame>) {
@@ -166,7 +170,7 @@ impl eframe::App for App {
         if let Some(menu) = self.menu.as_mut() {
             raw.events.append(&mut menu.input);
         }
-        embed::before_input(ctx, |out| self.app.frame_input(out));
+        self.before_input(ctx);
     }
     fn logic(&mut self, ctx: &egui::Context, frame: &mut eframe::Frame) {
         self.logic_pass(ctx, Some(frame));
@@ -1202,7 +1206,7 @@ mod smoke {
         /// Returns whether the frame sent a close command.
         fn step(&mut self, events: Vec<egui::Event>) -> bool {
             let Run { app, frames, ctx, .. } = self;
-            embed::before_input(ctx, |out| app.app.frame_input(out));
+            app.before_input(ctx);
             let mut first = true;
             frames.frame_without_input(events, |ui| {
                 if std::mem::take(&mut first) {
@@ -1225,7 +1229,7 @@ mod smoke {
         /// cancelling the close.
         fn close_request_is_let_through(&mut self) -> bool {
             let Run { app, ctx, .. } = self;
-            embed::before_input(ctx, |out| app.app.frame_input(out));
+            app.before_input(ctx);
             let mut input =
                 egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(1440.0, 920.0))), ..Default::default() };
             input.viewports.insert(egui::ViewportId::ROOT, egui::ViewportInfo { events: vec![egui::ViewportEvent::Close], ..Default::default() });
