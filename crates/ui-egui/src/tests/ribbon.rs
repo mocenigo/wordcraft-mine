@@ -178,3 +178,5 @@ fn a_click_on_the_shown_tab_hides_the_ribbon() {
     h.run_steps(3);
     assert!(h.state().ui.tab == "Home" && !h.state().ui.ribbon_collapsed, "a click on any tab brings it back");
 }
+
+}
