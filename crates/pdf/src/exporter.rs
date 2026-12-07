@@ -1,5 +1,5 @@
 use super::export::Fit;
-use super::glyphs::{baseline, cluster_ends, glyph_id, glyph_outlines, left_to_right, split_clusters, visual_order};
+use super::glyphs::{baseline, cluster_ends, glyph_id, glyph_outlines, left_to_right, split_clusters_with_actual, visual_order};
 use super::options::{PdfError, PdfOptions};
 use super::paint::{append_path, fill, grown, norm, ok, paint_fill, pdf_line_cap, rect_path, shape_effects, shape_path};
 use super::picture::{Vector, build_vector, load_image, paint_of, vector_picture};
@@ -35,6 +35,8 @@ pub(crate) struct LinkRect {
     pub(crate) x1: f32,
     pub(crate) y1: f32,
     pub(crate) target: String,
+    /// A picture has its own rectangle even if adjacent linked text uses the same address.
+    pub(crate) picture: bool,
     /// `(para_idx, child_idx)` in `Exporter::tags` for this link's `Tag::Link` group.
     pub(crate) tag: Option<(usize, usize)>,
     /// Reading-order position ([`TagEntry::at`]) where this link was drawn.
@@ -271,7 +273,8 @@ impl Exporter<'_> {
                 s.end_tagged();
                 self.attach_para_link(idx, id);
             }
-            Draw::Glyphs { .. } | Draw::Turned { .. } => self.tagged(s, Role::Para(idx), None, |me, s| me.draw(s, d)),
+            Draw::Glyphs { .. } => self.draw_glyphs_item(s, d, Some(idx)),
+            Draw::Turned { .. } => self.tagged(s, Role::Para(idx), None, |me, s| me.draw(s, d)),
             // A picture marked decorative: an artifact screen readers skip.
             Draw::Image { decorative: true, .. } => self.tagged(s, Role::Artifact(ArtifactType::Other), None, |me, s| me.draw(s, d)),
             Draw::Image { alt, .. } => self.tagged(s, Role::Figure(Some((story, path))), Some(alt), |me, s| me.draw(s, d)),
@@ -329,9 +332,11 @@ impl Exporter<'_> {
         let dopts = self.opts.display_options();
         // What the items share (the authors' colours, the clipped cells) is worked out once per page.
         let shown = ItemDisplay::new(self.doc, page);
+        let page_bounds = kurbo::Rect::new(0.0, 0.0, f64::from(page.w), f64::from(page.h));
         self.at.1 = 0;
         for it in &page.header {
             let draws = shown.draws(it, &dopts);
+            self.picture_links(&draws, page_bounds);
             self.tagged(s, Role::Artifact(ArtifactType::Other), None, |me, s| {
                 for d in &draws {
                     me.draw(s, d);
@@ -341,6 +346,7 @@ impl Exporter<'_> {
         self.at.1 = usize::MAX;
         for it in &page.footer {
             let draws = shown.draws(it, &dopts);
+            self.picture_links(&draws, page_bounds);
             self.tagged(s, Role::Artifact(ArtifactType::Other), None, |me, s| {
                 for d in &draws {
                     me.draw(s, d);
@@ -350,6 +356,7 @@ impl Exporter<'_> {
         for (i, it) in page.items.iter().enumerate() {
             self.at.1 = page.reading.get(i).copied().unwrap_or(i).saturating_add(1).min(usize::MAX - 1);
             let draws = shown.draws(it, &dopts);
+            self.picture_links(&draws, page_bounds);
             match it {
                 Placed::Lines { story, path, para, l0, l1, .. } => {
                     let idx = self.entry(*story, path, para, *l0..*l1);

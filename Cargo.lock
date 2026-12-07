@@ -4,18 +4,18 @@ version = 4
 
 [[package]]
 name = "accesskit"
-version = "0.25.2"
+version = "0.25.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4e883d1d28c5fd5568c79ed2d2bd48d9f2fd3945c8974ed0f53690ceddb051be"
+checksum = "ad442f58ee04714aaa0ba0a2768c1ea1935b29507bb22ddece8cbbc76db02932"
 dependencies = [
  "uuid",
 ]
 
 [[package]]
 name = "accesskit_atspi_common"
-version = "0.21.1"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "24f5baf62e34a4a6c30e3d697e4782f821a7337049c44c3b40576a27dfbb580d"
+checksum = "52c182f9c282ac9c5638d876d551d15e5f7d397ec263349a0c6a2b61595dd5e4"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
@@ -27,23 +27,23 @@ dependencies = [
 
 [[package]]
 name = "accesskit_consumer"
-version = "0.39.2"
+version = "0.39.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f3da8f27636015191b2264ee1df681503170a632cafd832fdc1edfdd4e3a2fd3"
+checksum = "8a45e2bb300bea6d5f33a82c3e051c3ddc6f41c209750f68a0acbe991a284344"
 dependencies = [
  "accesskit",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
 ]
 
 [[package]]
 name = "accesskit_ios"
-version = "0.2.2"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a5280724673bbfa8b30a838c013500b719392989be3b97c5a9964062c252c232"
+checksum = "28e539d64b27fd4c14de8f78ada8f7c944c092f52f7e49fb63316507a57f6937"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "objc2 0.5.3",
  "objc2-foundation 0.2.2",
  "objc2-ui-kit 0.2.2",
@@ -51,13 +51,13 @@ dependencies = [
 
 [[package]]
 name = "accesskit_macos"
-version = "0.27.2"
+version = "0.27.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "123828ceeec755b05255e3976cb0852993202de98a0626c97dd8d34246991f84"
+checksum = "5701624bf6a11efb6d4c8e922bf44126ed96250e5faa9a7a0468c979635839a4"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "objc2 0.5.3",
  "objc2-app-kit 0.2.2",
  "objc2-foundation 0.2.2",
@@ -65,9 +65,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_unix"
-version = "0.24.1"
+version = "0.24.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "30d5192871228c54f1b0fb4a85cef000e11a3804f25d2165f14afa0daa67f3f6"
+checksum = "202f24df034a7476d07b7f74284de84f6d62aabd858dbe7ee9cad3b7ad6f8f9d"
 dependencies = [
  "accesskit",
  "accesskit_atspi_common",
@@ -83,13 +83,13 @@ dependencies = [
 
 [[package]]
 name = "accesskit_windows"
-version = "0.35.2"
+version = "0.35.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "498668b90da9995302a0055aaecad4756932333da2ddef6baee1c00844c430fc"
+checksum = "ce63f35d6bdcf59f26b76b3379063f738e6412cef46999cc772d46aa3de35adb"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "static_assertions",
  "windows",
  "windows-core",
@@ -97,9 +97,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_winit"
-version = "0.34.2"
+version = "0.34.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd4ab4437b520ff03088fbe48676a11e7d44a929535e64b31432c1073e48dbcc"
+checksum = "ee96dd150375c05912d8a473f98c2fb155fb3234fac88292d396548a2460fa77"
 dependencies = [
  "accesskit",
  "accesskit_ios",
@@ -118,9 +118,9 @@ checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
 
 [[package]]
 name = "aes"
-version = "0.9.4"
+version = "0.9.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc0fc36d7440d015b45468ba08a21e80e056ebbd014c611c6298bb7503e04bd1"
+checksum = "35f0f96ce78e38c3dc6d8948aa8163d06385be74000f3c7a95bf1eef35d3ea32"
 dependencies = [
  "cipher",
  "cpubits",
@@ -129,14 +129,13 @@ dependencies = [
 
 [[package]]
 name = "ahash"
-version = "0.8.16"
+version = "0.8.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "df3ca8d1551af9c10613a1d38022524dc2ea76206f87b36e9d273bbe8e3e8d05"
+checksum = "5a15f179cd60c4584b8a8c596927aadc462e27f2ca70c04e0071964a73ba7a75"
 dependencies = [
  "cfg-if",
- "getrandom 0.4.3",
+ "getrandom 0.3.4",
  "once_cell",
- "serde",
  "version_check",
  "zerocopy",
 ]
@@ -182,9 +181,9 @@ dependencies = [
 
 [[package]]
 name = "allocator-api2"
-version = "0.2.22"
+version = "0.2.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014"
+checksum = "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923"
 
 [[package]]
 name = "ambient-authority"
@@ -219,9 +218,9 @@ checksum = "fc7eb209b1518d6bb87b283c20095f5228ecda460da70b44f0802523dea6da04"
 
 [[package]]
 name = "android_system_properties"
-version = "0.1.7"
+version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f"
+checksum = "ae221649c9976a6f6c56ae1facf410f3ddb33cc661c4b7b61020a912d4237fbc"
 dependencies = [
  "libc",
 ]
@@ -238,15 +237,15 @@ dependencies = [
 
 [[package]]
 name = "anstyle"
-version = "1.0.15"
+version = "1.0.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7"
+checksum = "940b3a0ca603d1eade50a4846a2afffd5ef57a9feac2c0e2ec2e14f9ead76000"
 
 [[package]]
 name = "anyhow"
-version = "1.0.105"
+version = "1.0.104"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
+checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
 
 [[package]]
 name = "arbitrary"
@@ -286,9 +285,9 @@ checksum = "76a2e8124351fda1ef8aaaa3bbd7ebbcb486bbcd4225aca0aa0d84bb2db8fecb"
 
 [[package]]
 name = "arrayvec"
-version = "0.7.9"
+version = "0.7.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d"
+checksum = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56"
 dependencies = [
  "serde",
 ]
@@ -334,9 +333,9 @@ dependencies = [
 
 [[package]]
 name = "async-executor"
-version = "1.14.1"
+version = "1.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f426a31126c735126297bc5ea7a521263c9faff4f63ca415267ee625651c4f37"
+checksum = "c96bf972d85afc50bf5ab8fe2d54d1586b4e0b46c97c50a0c9e71e2f7bcd812a"
 dependencies = [
  "async-task",
  "concurrent-queue",
@@ -366,9 +365,9 @@ dependencies = [
 
 [[package]]
 name = "async-lock"
-version = "3.5.0"
+version = "3.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0876700b0d007ad25d5508865a4259c3af9af6d296bf663a0d586d0bc3369f6f"
+checksum = "290f7f2596bd5b78a9fec8088ccd89180d7f9f55b94b0576823bbbdc72ee8311"
 dependencies = [
  "event-listener",
  "event-listener-strategy",
@@ -401,7 +400,7 @@ checksum = "4f8abc12baad266b1c8cec146854c195b5864b4221d4b2ca7296a7ae82d9e451"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -424,9 +423,9 @@ dependencies = [
 
 [[package]]
 name = "async-task"
-version = "4.8.0"
+version = "4.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba73fde82d895a41b0f864a3657264424d9804474e343edc5ca2a4a804218736"
+checksum = "8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de"
 
 [[package]]
 name = "async-trait"
@@ -436,7 +435,7 @@ checksum = "82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -490,9 +489,9 @@ checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
 name = "aws-lc-rs"
-version = "1.19.0"
+version = "1.18.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "048006790404103c488e6c5616b3e7e702a71292aadda08e8f7698a9e0d2eb53"
+checksum = "faac5829c2b74c28f830747e7818ccfb684261b5f48a1118b1e2a13d36dfab13"
 dependencies = [
  "aws-lc-sys",
  "untrusted 0.7.1",
@@ -501,9 +500,9 @@ dependencies = [
 
 [[package]]
 name = "aws-lc-sys"
-version = "0.47.0"
+version = "0.46.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8bfbe32ac36b3c428696ce315464181bc4029d689fd58e3f2a4e58c252242f52"
+checksum = "f1622d8446a2d4b2ce0c7eefc73dd43a99779028d5ee5c2dd8073a658ba8a2bc"
 dependencies = [
  "cc",
  "cmake",
@@ -544,7 +543,7 @@ dependencies = [
  "proc-macro2",
  "quote",
  "regex",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "shlex 1.3.0",
  "syn 2.0.119",
 ]
@@ -564,7 +563,7 @@ version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "56d87354e4229f54a44f7bf2435906a4656dba36026ab6eaca629a2c436a691c"
 dependencies = [
- "bit-vec 0.10.2",
+ "bit-vec 0.10.1",
 ]
 
 [[package]]
@@ -575,9 +574,9 @@ checksum = "b71798fca2c1fe1086445a7258a4bc81e6e49dcd24c8d0dd9a1e57395b603f51"
 
 [[package]]
 name = "bit-vec"
-version = "0.10.2"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72503af1e72be411d74ca45cd6b309878fcb35354e252fc2a3a8bda3a97082a0"
+checksum = "5727b15fa97d4f4fee0a3b7c3d550ed0269f54329207b86388de918604e31269"
 dependencies = [
  "borsh",
  "serde",
@@ -671,7 +670,7 @@ dependencies = [
  "proc-macro-crate",
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -687,13 +686,13 @@ dependencies = [
 
 [[package]]
 name = "brotli"
-version = "9.1.5"
+version = "9.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8aa80dae1bf2461007e6b64308edc7c59b1aca84e5b0fc59dc0a22606d897a86"
+checksum = "9071f285ed78f04f37d675abaaef5de7689e2f30a216c8dc6795465d81910a13"
 dependencies = [
  "alloc-no-stdlib 3.0.0",
  "alloc-stdlib 0.3.0",
- "brotli-decompressor 6.4.2",
+ "brotli-decompressor 6.3.1",
 ]
 
 [[package]]
@@ -708,9 +707,9 @@ dependencies = [
 
 [[package]]
 name = "brotli-decompressor"
-version = "6.4.2"
+version = "6.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "968e28b51837a735d00f25c8d10cca6ab376cec4813a65bb8eab1bbce97502c2"
+checksum = "75c74c9c51b9140663e196b5fb88bc94c334d7a497c8311cb759d8557874747f"
 dependencies = [
  "alloc-no-stdlib 3.0.0",
  "alloc-stdlib 0.3.0",
@@ -718,9 +717,9 @@ dependencies = [
 
 [[package]]
 name = "bumpalo"
-version = "3.20.4"
+version = "3.20.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db"
+checksum = "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
 
 [[package]]
 name = "bytemuck"
@@ -739,7 +738,7 @@ checksum = "6a1f896587b6f2c069c73d2f0913e2d590c3990285cd2f0b6aa02b786b4c679c"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -750,9 +749,9 @@ checksum = "8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495"
 
 [[package]]
 name = "bytes"
-version = "1.12.2"
+version = "1.12.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
+checksum = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
 
 [[package]]
 name = "calendrical_calculations"
@@ -823,7 +822,7 @@ dependencies = [
  "ambient-authority",
  "fs-set-times",
  "io-extras",
- "io-lifetimes 3.0.2",
+ "io-lifetimes 3.0.1",
  "ipnet",
  "maybe-owned",
  "rustix 1.1.6",
@@ -834,9 +833,9 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.13.0"
+version = "1.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "53b4e5299ae8fd0d9e848f3efafd5b4feed729b8c731df9d62375cb1efdc3f4e"
+checksum = "f74872d07caf508b30a21f6836e7d7016a2eaf7d9ff4f48deaa58cd8a0407630"
 dependencies = [
  "find-msvc-tools",
  "jobserver",
@@ -928,7 +927,7 @@ dependencies = [
  "num-traits",
  "serde",
  "wasm-bindgen",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -954,9 +953,9 @@ dependencies = [
 
 [[package]]
 name = "clipboard-win"
-version = "5.5.0"
+version = "5.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9b76efc7832e7f5d7c01ab24ca5cd8041a47dd58e2f6054bfb53a815a2b4bf6f"
+checksum = "052af7878466feccda12ba7a6a67d019d712f296809559b47c12c8cc196d3a9a"
 dependencies = [
  "error-code",
 ]
@@ -1047,9 +1046,9 @@ dependencies = [
 
 [[package]]
 name = "combine"
-version = "4.6.9"
+version = "4.6.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4356eba6976435498d05a311ee9fc486da3bc81c200d3f0d7dd9703b41913f92"
+checksum = "cfc320937d09e6de266b31b9afb480f197d7a861be86be7cb2ea7e5d1bfffc5e"
 dependencies = [
  "bytes",
  "memchr",
@@ -1072,18 +1071,9 @@ checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
 
 [[package]]
 name = "const-oid"
-version = "0.10.3"
+version = "0.10.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a"
-
-[[package]]
-name = "constant_time_eq"
-version = "0.6.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "144e7f1de087984240b7816d47f698b414979faa6f40839c5b86d6bd47db57b7"
-dependencies = [
- "rustversion",
-]
+checksum = "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c"
 
 [[package]]
 name = "cookie-factory"
@@ -1183,7 +1173,7 @@ dependencies = [
 [[package]]
 name = "craft"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-automation",
  "craft-behavior",
@@ -1234,7 +1224,7 @@ dependencies = [
 [[package]]
 name = "craft-appkit"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "block2 0.6.2",
  "objc2 0.6.5",
@@ -1246,7 +1236,7 @@ dependencies = [
 [[package]]
 name = "craft-atomic"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "rustix 1.1.6",
 ]
@@ -1254,7 +1244,7 @@ dependencies = [
 [[package]]
 name = "craft-automation"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "base64 0.23.1",
  "craft-behavior",
@@ -1279,7 +1269,7 @@ dependencies = [
 [[package]]
 name = "craft-behavior"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "accesskit",
  "bitflags 2.13.2",
@@ -1298,7 +1288,7 @@ dependencies = [
 [[package]]
 name = "craft-browse"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-docpath",
@@ -1316,12 +1306,12 @@ dependencies = [
 [[package]]
 name = "craft-cfb"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 
 [[package]]
 name = "craft-cloud-ui"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "egui",
 ]
@@ -1329,7 +1319,7 @@ dependencies = [
 [[package]]
 name = "craft-cms"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "md-5",
  "rayon",
@@ -1338,12 +1328,12 @@ dependencies = [
 [[package]]
 name = "craft-codepage"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 
 [[package]]
 name = "craft-color"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "serde",
 ]
@@ -1351,7 +1341,7 @@ dependencies = [
 [[package]]
 name = "craft-color-ui"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-cms",
@@ -1374,7 +1364,7 @@ dependencies = [
 [[package]]
 name = "craft-control"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-ai-agents",
  "craft-atomic",
@@ -1390,7 +1380,7 @@ dependencies = [
 [[package]]
 name = "craft-control-protocol"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "getrandom 0.3.4",
  "serde_json",
@@ -1400,7 +1390,7 @@ dependencies = [
 [[package]]
 name = "craft-dds"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "rayon",
 ]
@@ -1408,7 +1398,7 @@ dependencies = [
 [[package]]
 name = "craft-dialogs"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "block2 0.6.2",
  "craft-appkit",
@@ -1434,7 +1424,7 @@ dependencies = [
 [[package]]
 name = "craft-doc-binary"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "chrono",
  "craft-cfb",
@@ -1451,7 +1441,7 @@ dependencies = [
 [[package]]
 name = "craft-docpath"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "serde",
 ]
@@ -1459,7 +1449,7 @@ dependencies = [
 [[package]]
 name = "craft-docx"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "base64 0.23.1",
  "chrono",
@@ -1479,7 +1469,7 @@ dependencies = [
 [[package]]
 name = "craft-draw"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-color-ui",
@@ -1498,7 +1488,7 @@ dependencies = [
 [[package]]
 name = "craft-drawingml"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "chrono",
  "craft-xml",
@@ -1510,7 +1500,7 @@ dependencies = [
 [[package]]
 name = "craft-flags"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-atomic",
  "dirs",
@@ -1520,7 +1510,7 @@ dependencies = [
 [[package]]
 name = "craft-flow"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-wordmodel",
  "image",
@@ -1530,7 +1520,7 @@ dependencies = [
 [[package]]
 name = "craft-font-catalog"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "fontique",
  "harfrust 0.13.3",
@@ -1545,7 +1535,7 @@ dependencies = [
 [[package]]
 name = "craft-font-manager"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-font-catalog",
@@ -1564,7 +1554,7 @@ dependencies = [
 [[package]]
 name = "craft-font-os-windows"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "windows-registry",
  "windows-sys 0.61.2",
@@ -1573,7 +1563,7 @@ dependencies = [
 [[package]]
 name = "craft-font-store"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "cap-primitives",
  "craft-atomic",
@@ -1596,9 +1586,9 @@ dependencies = [
 [[package]]
 name = "craft-font-subset"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
- "brotli 9.1.5",
+ "brotli 9.1.3",
  "harfbuzz-subset-sys",
  "skrifa 0.49.0",
  "thiserror 2.0.21",
@@ -1609,19 +1599,28 @@ dependencies = [
 [[package]]
 name = "craft-fonts-build"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-font-subset",
 ]
 
 [[package]]
+name = "craft-geom"
+version = "0.1.0"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
+dependencies = [
+ "kurbo",
+ "serde",
+]
+
+[[package]]
 name = "craft-gpu"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "egui-wgpu",
  "log",
- "pollster 1.0.3",
+ "pollster 1.0.1",
  "serde",
  "thiserror 2.0.21",
 ]
@@ -1629,7 +1628,7 @@ dependencies = [
 [[package]]
 name = "craft-host"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "bitflags 2.13.2",
  "craft-i18n",
@@ -1642,7 +1641,7 @@ dependencies = [
 [[package]]
 name = "craft-html"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-codepage",
  "craft-flow",
@@ -1655,10 +1654,10 @@ dependencies = [
 [[package]]
 name = "craft-i18n"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
- "brotli 9.1.5",
- "brotli-decompressor 6.4.2",
+ "brotli 9.1.3",
+ "brotli-decompressor 6.3.1",
  "chrono",
  "fixed_decimal",
  "icu_calendar",
@@ -1685,7 +1684,7 @@ dependencies = [
 [[package]]
 name = "craft-image-codecs"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-dds",
  "craft-jpeg",
@@ -1712,7 +1711,7 @@ dependencies = [
 [[package]]
 name = "craft-imaging"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-color-ui",
@@ -1730,7 +1729,7 @@ dependencies = [
 [[package]]
 name = "craft-jpeg"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -1738,7 +1737,7 @@ dependencies = [
 [[package]]
 name = "craft-keymap"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-host",
  "craft-i18n",
@@ -1753,7 +1752,7 @@ dependencies = [
 [[package]]
 name = "craft-latex"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-flow",
  "craft-math",
@@ -1764,7 +1763,7 @@ dependencies = [
 [[package]]
 name = "craft-markdown"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-flow",
  "craft-html",
@@ -1774,7 +1773,7 @@ dependencies = [
 [[package]]
 name = "craft-math"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-xml",
  "roxmltree",
@@ -1784,7 +1783,7 @@ dependencies = [
 [[package]]
 name = "craft-mcp-server"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "serde_json",
 ]
@@ -1792,7 +1791,7 @@ dependencies = [
 [[package]]
 name = "craft-menu"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -1810,9 +1809,9 @@ dependencies = [
 [[package]]
 name = "craft-metadata"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
- "brotli-decompressor 6.4.2",
+ "brotli-decompressor 6.3.1",
  "chrono",
  "craft-tiff",
  "quick-xml 0.41.0",
@@ -1822,7 +1821,7 @@ dependencies = [
 [[package]]
 name = "craft-metafile"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "encoding_rs",
  "image",
@@ -1833,7 +1832,7 @@ dependencies = [
 [[package]]
 name = "craft-mime"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "chardetng",
  "chrono",
@@ -1844,7 +1843,7 @@ dependencies = [
 [[package]]
 name = "craft-nightly"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "uds_windows",
  "winsafe",
@@ -1853,7 +1852,7 @@ dependencies = [
 [[package]]
 name = "craft-odf"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "aes",
  "base64 0.23.1",
@@ -1871,7 +1870,7 @@ dependencies = [
  "js-sys",
  "log",
  "sha1 0.11.0",
- "sha2 0.11.3",
+ "sha2 0.11.1",
  "thiserror 2.0.21",
  "zeroize",
 ]
@@ -1879,7 +1878,7 @@ dependencies = [
 [[package]]
 name = "craft-ods"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-odf",
  "craft-sheet",
@@ -1890,7 +1889,7 @@ dependencies = [
 [[package]]
 name = "craft-offcrypto"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "aes",
  "base64 0.23.1",
@@ -1899,7 +1898,7 @@ dependencies = [
  "getrandom 0.3.4",
  "hmac 0.13.0",
  "sha1 0.11.0",
- "sha2 0.11.3",
+ "sha2 0.11.1",
  "thiserror 2.0.21",
  "zeroize",
 ]
@@ -1907,7 +1906,7 @@ dependencies = [
 [[package]]
 name = "craft-opc"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-xml",
  "craft-zip",
@@ -1918,7 +1917,7 @@ dependencies = [
 [[package]]
 name = "craft-pages"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-keymap",
@@ -1932,9 +1931,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "craft-pathops"
+version = "0.1.0"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
+dependencies = [
+ "craft-geom",
+ "kurbo",
+ "linesweeper",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "craft-pdf"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "krilla",
  "serde",
@@ -1944,7 +1954,7 @@ dependencies = [
 [[package]]
 name = "craft-platform"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "arboard",
  "async-channel",
@@ -1956,11 +1966,14 @@ dependencies = [
  "craft-docpath",
  "craft-host",
  "craft-i18n",
+ "craft-png",
  "craft-theme",
  "fmv-macos-events",
  "futures-lite",
+ "image",
  "js-sys",
  "log",
+ "notify",
  "objc2-app-kit 0.3.2",
  "objc2-core-foundation",
  "objc2-core-graphics",
@@ -1968,6 +1981,7 @@ dependencies = [
  "rfd",
  "serde",
  "serde_json",
+ "sha2 0.10.9",
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
@@ -1980,9 +1994,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "craft-png"
+version = "0.1.0"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
+dependencies = [
+ "png 0.18.1",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "craft-print"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2006,7 +2029,7 @@ dependencies = [
 [[package]]
 name = "craft-proof"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "log",
  "miniz_oxide 0.9.1",
@@ -2017,7 +2040,7 @@ dependencies = [
 [[package]]
 name = "craft-quit"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "dispatch2",
  "egui",
@@ -2030,7 +2053,7 @@ dependencies = [
 [[package]]
 name = "craft-review"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "base64 0.23.1",
  "craft-behavior",
@@ -2049,7 +2072,7 @@ dependencies = [
 [[package]]
 name = "craft-rtf"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-codepage",
  "craft-flow",
@@ -2062,7 +2085,7 @@ dependencies = [
 [[package]]
 name = "craft-settings"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-atomic",
  "craft-host",
@@ -2079,18 +2102,20 @@ dependencies = [
 [[package]]
 name = "craft-sheet"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 
 [[package]]
 name = "craft-ssip"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 
 [[package]]
 name = "craft-svg"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
+ "craft-geom",
+ "craft-pathops",
  "craft-xml",
  "flate2",
  "kurbo",
@@ -2099,14 +2124,12 @@ dependencies = [
  "roxmltree",
  "thiserror 2.0.21",
  "usvg",
- "vectorcraft-geom",
- "vectorcraft-pathops",
 ]
 
 [[package]]
 name = "craft-table"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-keymap",
@@ -2118,7 +2141,7 @@ dependencies = [
 [[package]]
 name = "craft-text"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2142,7 +2165,7 @@ dependencies = [
 [[package]]
 name = "craft-theme"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "bitflags 2.13.2",
  "craft-tracked",
@@ -2157,7 +2180,7 @@ dependencies = [
 [[package]]
 name = "craft-theme-store"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-atomic",
  "craft-behavior",
@@ -2172,7 +2195,7 @@ dependencies = [
 [[package]]
 name = "craft-tiff"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -2182,7 +2205,7 @@ dependencies = [
 [[package]]
 name = "craft-time"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -2191,7 +2214,7 @@ dependencies = [
 [[package]]
 name = "craft-timeline"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-keymap",
@@ -2206,12 +2229,12 @@ dependencies = [
 [[package]]
 name = "craft-tracked"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 
 [[package]]
 name = "craft-ui"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-cloud-ui",
  "craft-ui-canvas",
@@ -2225,7 +2248,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-canvas"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-font-catalog",
@@ -2242,7 +2265,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-contract"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "accesskit",
  "craft-behavior",
@@ -2280,7 +2303,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-macros"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -2291,7 +2314,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-panels"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2309,7 +2332,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-patterns"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2330,7 +2353,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-shell"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2346,12 +2369,13 @@ dependencies = [
  "raw-window-handle",
  "serde",
  "web-time",
+ "winit",
 ]
 
 [[package]]
 name = "craft-ui-test-kit"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2362,7 +2386,7 @@ dependencies = [
 [[package]]
 name = "craft-ui-widgets"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-behavior",
  "craft-host",
@@ -2376,12 +2400,13 @@ dependencies = [
  "log",
  "serde",
  "smallvec",
+ "unicode-segmentation",
 ]
 
 [[package]]
 name = "craft-update"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "base64 0.22.1",
  "chrono",
@@ -2407,13 +2432,13 @@ dependencies = [
  "verifysign",
  "winreg",
  "winsafe",
- "zip 9.9.0",
+ "zip 9.1.0",
 ]
 
 [[package]]
 name = "craft-web-api"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "js-sys",
  "serde_json",
@@ -2424,7 +2449,7 @@ dependencies = [
 [[package]]
 name = "craft-web-host"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-host",
  "craft-platform",
@@ -2436,7 +2461,7 @@ dependencies = [
 [[package]]
 name = "craft-win32"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "winsafe",
 ]
@@ -2444,7 +2469,7 @@ dependencies = [
 [[package]]
 name = "craft-window"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-appkit",
  "craft-atomic",
@@ -2476,7 +2501,7 @@ dependencies = [
 [[package]]
 name = "craft-wordmodel"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "base64 0.23.1",
  "craft-math",
@@ -2490,7 +2515,7 @@ dependencies = [
 [[package]]
 name = "craft-xls"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-cfb",
  "craft-sheet",
@@ -2503,7 +2528,7 @@ dependencies = [
 [[package]]
 name = "craft-xlsx"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "craft-drawingml",
  "craft-opc",
@@ -2515,7 +2540,7 @@ dependencies = [
 [[package]]
 name = "craft-xml"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "quick-xml 0.41.0",
  "serde",
@@ -2525,18 +2550,18 @@ dependencies = [
 [[package]]
 name = "craft-zip"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "flate2",
  "thiserror 2.0.21",
- "zip 9.9.0",
+ "zip 9.1.0",
 ]
 
 [[package]]
 name = "crc32fast"
-version = "1.5.6"
+version = "1.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945"
+checksum = "01a7799fd6b852db0e61728dde9a204c423b44d689dbd432522543614b490e78"
 dependencies = [
  "cfg-if",
 ]
@@ -2614,9 +2639,9 @@ dependencies = [
 
 [[package]]
 name = "ctutils"
-version = "0.4.8"
+version = "0.4.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "261af4dc7a06ea8a527a8717d8cbba3417530d6ea14e1edb3de6b67806be474f"
+checksum = "a2376ffd6f96d8a9db59875b4b6b0237d6900b5baf64279714e05493ce64828a"
 dependencies = [
  "cmov",
 ]
@@ -2698,7 +2723,7 @@ checksum = "1b034bd7d5f032402a2479444dcc6f74e36a03f31854d41680fb240ef682a1ac"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -2732,7 +2757,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2"
 dependencies = [
  "block-buffer 0.12.1",
- "const-oid 0.10.3",
+ "const-oid 0.10.2",
  "crypto-common 0.2.2",
  "ctutils",
 ]
@@ -2755,7 +2780,7 @@ dependencies = [
  "libc",
  "option-ext",
  "redox_users",
- "windows-sys 0.101.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -2784,7 +2809,7 @@ checksum = "c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -2933,7 +2958,7 @@ dependencies = [
  "objc2-foundation 0.3.2",
  "parking_lot",
  "percent-encoding",
- "pollster 1.0.3",
+ "pollster 1.0.1",
  "profiling",
  "raw-window-handle",
  "send_wrapper",
@@ -3050,7 +3075,7 @@ dependencies = [
  "kittest",
  "log",
  "open",
- "pollster 1.0.3",
+ "pollster 1.0.1",
  "serde",
  "tempfile",
  "toml",
@@ -3085,9 +3110,9 @@ checksum = "edd0f118536f44f5ccd48bcb8b111bdc3de888b58c74639dfb034a357d0f206d"
 
 [[package]]
 name = "encoding_rs"
-version = "0.8.44"
+version = "0.8.42"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "89253175e704ab869b04f9db224d38630e0211a53841a79181deae0889e169f5"
+checksum = "8e985e0451871ad22fb8d2b6b076e2028a502a0d3950998c2c5c0a4f9b5d9679"
 dependencies = [
  "cfg-if",
  "core_detect",
@@ -3120,7 +3145,7 @@ checksum = "7127272f64b3e098f7d81f350d672081b879bff896d219c42370dc858b1af9ff"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -3175,21 +3200,21 @@ name = "epaint_default_fonts"
 version = "0.37.0"
 source = "git+https://github.com/mocenigo/egui-mine?rev=f88d1266833627a834e677be53f53c0885537eb9#f88d1266833627a834e677be53f53c0885537eb9"
 dependencies = [
- "brotli 9.1.5",
- "brotli-decompressor 6.4.2",
+ "brotli 9.1.3",
+ "brotli-decompressor 6.3.1",
 ]
 
 [[package]]
 name = "equivalent"
-version = "1.0.3"
+version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
+checksum = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
 
 [[package]]
 name = "errno"
-version = "0.3.15"
+version = "0.3.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
+checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
  "windows-sys 0.61.2",
@@ -3281,9 +3306,9 @@ checksum = "28dea519a9695b9977216879a3ebfddf92f1c08c05d984f8996aecd6ecdc811d"
 
 [[package]]
 name = "filetime"
-version = "0.2.30"
+version = "0.2.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e1255e7a9f1902190d4c10a75f2f7f495d3d3ce13e9ba26e6c48683a0f4dbed7"
+checksum = "5c287a33c7f0a620c38e641e7f60827713987b3c0f26e8ddc9462cc69cf75759"
 dependencies = [
  "cfg-if",
  "libc",
@@ -3291,9 +3316,9 @@ dependencies = [
 
 [[package]]
 name = "find-msvc-tools"
-version = "0.1.17"
+version = "0.1.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f35b0b9b788e7109a8eb0607f5c8a13495edee3ef8e246f60f0664a7cd25b277"
+checksum = "aedcfb3409746eddb02b9e19ebda1c3394f759a152e48ee875a0844d1b955484"
 
 [[package]]
 name = "fixed_decimal"
@@ -3308,9 +3333,9 @@ dependencies = [
 
 [[package]]
 name = "fixedbitset"
-version = "0.5.9"
+version = "0.5.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5905ec755cc8386d7928353e4d356d2be3e89e81e5ca01fe630a1ca4d08dc175"
+checksum = "1d674e81391d1e1ab681a28d99df07927c6d4aa5b027d7da16ba32d1d21ecd99"
 
 [[package]]
 name = "flagset"
@@ -3320,9 +3345,9 @@ checksum = "b7ac824320a75a52197e8f2d787f6a38b6718bb6897a35142d749af3c0e8f4fe"
 
 [[package]]
 name = "flate2"
-version = "1.1.11"
+version = "1.1.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4"
+checksum = "6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb"
 dependencies = [
  "crc32fast",
  "miniz_oxide 0.9.1",
@@ -3413,7 +3438,7 @@ version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6688bc1294fe7117d788937b6c53480169b29c566954af490830d4c09da9516a"
 dependencies = [
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "linebender_resource_handle",
  "memmap2",
  "objc2 0.6.5",
@@ -3447,7 +3472,7 @@ checksum = "ea5190182e6915eb873ddbc16e23b711b6eb1f9c00a0d0a3a91b5f6228475225"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -3458,22 +3483,22 @@ checksum = "aa9a19cbb55df58761df49b23516a86d432839add4af60fc256da840f66ed35b"
 
 [[package]]
 name = "form_urlencoded"
-version = "1.2.3"
+version = "1.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e"
+checksum = "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf"
 dependencies = [
  "percent-encoding",
 ]
 
 [[package]]
 name = "fs-set-times"
-version = "0.20.4"
+version = "0.20.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7faf4684e58845f735514afb09ff7404ab7c26faf9f4d84dbc783a691256ee07"
+checksum = "94e7099f6313ecacbe1256e8ff9d617b75d1bcb16a6fddef94866d225a01a14a"
 dependencies = [
  "io-lifetimes 2.0.4",
  "rustix 1.1.6",
- "windows-sys 0.101.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -3506,9 +3531,9 @@ checksum = "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed"
 
 [[package]]
 name = "futures-lite"
-version = "2.7.0"
+version = "2.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28aadd44bf60a243dd4f49b467a5ff30fee9e4dbaed326795d433ffa8a561730"
+checksum = "f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad"
 dependencies = [
  "fastrand",
  "futures-core",
@@ -3525,7 +3550,7 @@ checksum = "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -3597,7 +3622,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1bd49230192a3797a9a4d6abe9b3eed6f7fa4c8a8a4947977c6f80025f92cbd8"
 dependencies = [
  "rustix 1.1.6",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -3688,7 +3713,7 @@ checksum = "282a26c1e23de04bdab3e34a21b6f877a479b96737792516b9b8b8f69b6661be"
 dependencies = [
  "bytemuck",
  "foldhash 0.2.0",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "log",
  "peniko",
  "png 0.18.1",
@@ -3806,9 +3831,9 @@ dependencies = [
 
 [[package]]
 name = "h2"
-version = "0.4.21"
+version = "0.4.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8"
+checksum = "7d29020232d6aa3fb1daca64c1127cf662cf97f254ae16c18c05b8ab635fc118"
 dependencies = [
  "atomic-waker",
  "bytes",
@@ -3903,9 +3928,9 @@ dependencies = [
 
 [[package]]
 name = "hashbrown"
-version = "0.17.2"
+version = "0.17.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
+checksum = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
 dependencies = [
  "foldhash 0.2.0",
 ]
@@ -3919,7 +3944,7 @@ checksum = "9f4d0e94ddd48749f06bbe4e5389fb9799a0c45bcaf00495042076ef05e3241a"
 [[package]]
 name = "hayro-cmap"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "brotli 8.0.4",
  "hayro-postscript",
@@ -3928,7 +3953,7 @@ dependencies = [
 [[package]]
 name = "hayro-interpret"
 version = "0.7.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "bitflags 2.13.2",
  "hayro-cmap",
@@ -3936,7 +3961,7 @@ dependencies = [
  "kurbo",
  "moxcms",
  "phf 0.13.1",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "siphasher",
  "skrifa 0.47.0",
  "smallvec",
@@ -3946,7 +3971,7 @@ dependencies = [
 [[package]]
 name = "hayro-jbig2"
 version = "0.3.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "fearless_simd",
  "hayro-ccitt",
@@ -3964,19 +3989,19 @@ dependencies = [
 [[package]]
 name = "hayro-postscript"
 version = "0.1.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 
 [[package]]
 name = "hayro-syntax"
 version = "0.7.2"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "flate2",
  "hayro-ccitt",
  "hayro-jbig2",
  "hayro-jpeg2000",
  "memchr",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "smallvec",
  "stringprep",
  "zune-jpeg",
@@ -4020,9 +4045,9 @@ dependencies = [
 
 [[package]]
 name = "http"
-version = "1.6.0"
+version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05"
+checksum = "918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0"
 dependencies = [
  "bytes",
  "itoa",
@@ -4068,9 +4093,9 @@ dependencies = [
 
 [[package]]
 name = "hyper"
-version = "1.13.0"
+version = "1.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3"
+checksum = "2c3e324da4c95177d6291d4c8730197c0d1822f8a9766814a4a44fa5ab797c9c"
 dependencies = [
  "atomic-waker",
  "bytes",
@@ -4454,9 +4479,9 @@ dependencies = [
 
 [[package]]
 name = "image-webp"
-version = "0.2.5"
+version = "0.2.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7c8d2831f3eb9706eeac62164959a288f12c047a3c53b353c6c00d5d60eb5c7f"
+checksum = "525e9ff3e1a4be2fbea1fdf0e98686a6d98b4d8f937e1bf7402245af1909e8c3"
 dependencies = [
  "byteorder-lite",
  "quick-error 2.0.1",
@@ -4481,14 +4506,34 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
 dependencies = [
  "equivalent",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
+]
+
+[[package]]
+name = "inotify"
+version = "0.11.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4cc00ea907cab49550b7da656f80ebb97be1b997d931fbcd28d39734e17ce592"
+dependencies = [
+ "bitflags 2.13.2",
+ "inotify-sys",
+ "libc",
+]
+
+[[package]]
+name = "inotify-sys"
+version = "0.1.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c033f80b2c113cdf91ab7a33faa9cbc014726dcad99880c8609af2a370edf37d"
+dependencies = [
+ "libc",
 ]
 
 [[package]]
 name = "inout"
-version = "0.2.6"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a580c13f0ffc335ef42dd3f6b1a41b726051c5e1656d9a3aa6fddb3c5dfbbf9"
+checksum = "4250ce6452e92010fdf7268ccc5d14faa80bb12fc741938534c58f16804e03c7"
 dependencies = [
  "hybrid-array",
 ]
@@ -4504,12 +4549,12 @@ dependencies = [
 
 [[package]]
 name = "io-extras"
-version = "0.19.1"
+version = "0.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "174362052ac8354d7e0c8be593872c476f204f83e6c4987d9ba760a3d801de26"
+checksum = "20fd6de4ccfcc187e38bc21cfa543cb5a302cb86a8b114eb7f0bf0dc9f8ac00f"
 dependencies = [
- "io-lifetimes 3.0.2",
- "windows-sys 0.101.0",
+ "io-lifetimes 3.0.1",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -4520,15 +4565,15 @@ checksum = "06432fb54d3be7964ecd3649233cddf80db2832f47fec34c01f65b3d9d774983"
 
 [[package]]
 name = "io-lifetimes"
-version = "3.0.2"
+version = "3.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b28156deaa5fb6c0f06c23351eefb194a4bc8e3a0e934c3cb13ff8496aa30481"
+checksum = "2f0fb0570afe1fed943c5c3d4102d5358592d8625fda6a0007fdbe65a92fba96"
 
 [[package]]
 name = "ipnet"
-version = "2.12.3"
+version = "2.12.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433"
+checksum = "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0"
 
 [[package]]
 name = "is-docker"
@@ -4569,9 +4614,9 @@ dependencies = [
 
 [[package]]
 name = "itoa"
-version = "1.0.19"
+version = "1.0.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
+checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
 name = "jni"
@@ -4587,7 +4632,7 @@ dependencies = [
  "simd_cesu8",
  "thiserror 2.0.21",
  "walkdir",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -4649,9 +4694,9 @@ checksum = "a0370574b86f7eca156b9f298392b5e69a23f8c86f3f865add60bbc2e79467a6"
 
 [[package]]
 name = "js-sys"
-version = "0.3.107"
+version = "0.3.106"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a"
+checksum = "7883d941dae510fb2d978fc3fe018c71c9e2892fd38854de3e8b92c2e5ad9cc5"
 dependencies = [
  "cfg-if",
  "futures-util",
@@ -4696,9 +4741,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "kqueue"
+version = "1.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8d763e5b24120b4ddf50de6c92308156765aabfbbccebf401da7cff2d70a41ea"
+dependencies = [
+ "kqueue-sys",
+ "libc",
+]
+
+[[package]]
+name = "kqueue-sys"
+version = "1.1.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "07293a4e297ac234359b510362495713f75ea345d5307140414f20c69ffeb087"
+dependencies = [
+ "bitflags 2.13.2",
+ "libc",
+]
+
+[[package]]
 name = "krilla"
 version = "0.8.2"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "base64 0.22.1",
  "bumpalo",
@@ -4710,7 +4775,7 @@ dependencies = [
  "indexmap",
  "pdf-writer",
  "png 0.18.1",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "siphasher",
  "skrifa 0.42.1",
  "smallvec",
@@ -4759,7 +4824,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d7c4b02199fee7c5d21a5ae7d8cfa79a6ef5bb2fc834d6e9058e89c825efdc55"
 dependencies = [
  "cfg-if",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -4777,7 +4842,7 @@ dependencies = [
  "bitflags 2.13.2",
  "libc",
  "plain",
- "redox_syscall 0.9.5",
+ "redox_syscall 0.9.4",
 ]
 
 [[package]]
@@ -4837,12 +4902,12 @@ checksum = "d4a5ff6bcca6c4867b1c4fd4ef63e4db7436ef363e0ad7531d1558856bae64f4"
 [[package]]
 name = "linesweeper"
 version = "0.5.0"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
 dependencies = [
  "arrayvec",
  "kurbo",
  "polycool",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "smallvec",
 ]
 
@@ -4875,9 +4940,9 @@ dependencies = [
 
 [[package]]
 name = "litrs"
-version = "1.1.0"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "02b614978e47ce529faee66579f2b2fe19c94aa96d910a6a9a8043b2b02d8175"
+checksum = "11d3d7f243d5c5a8b9bb5d6dd2b1602c0cb0b9db1621bafc7ed66e35ff9fe092"
 
 [[package]]
 name = "lock_api"
@@ -4890,9 +4955,9 @@ dependencies = [
 
 [[package]]
 name = "log"
-version = "0.4.35"
+version = "0.4.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
+checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
 
 [[package]]
 name = "lru-slab"
@@ -4933,9 +4998,9 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "memmap2"
-version = "0.9.12"
+version = "0.9.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b0ca1155a9ecc25aa12e8313a119f32edf0255fea2f44839c4ac0a12b2ac157"
+checksum = "d1219ed1b7f229ee7104d281dd01d6802fe28bb6e95d292942c4daacdeb798c0"
 dependencies = [
  "libc",
 ]
@@ -4951,9 +5016,9 @@ dependencies = [
 
 [[package]]
 name = "mime"
-version = "0.3.18"
+version = "0.3.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d5848f5a9e8117cf94f2f90faac24a87ff81600ff8628c1e3deaab572e76bfa1"
+checksum = "6877bb514081ee2a7ff5ef9de3281f14a4dd4bceac4c09388074a6b5df8a139a"
 
 [[package]]
 name = "minimal-lexical"
@@ -4983,11 +5048,12 @@ dependencies = [
 
 [[package]]
 name = "mio"
-version = "1.2.5"
+version = "1.2.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a"
+checksum = "1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee"
 dependencies = [
  "libc",
+ "log",
  "wasi",
  "windows-sys 0.61.2",
 ]
@@ -5050,9 +5116,9 @@ checksum = "743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d"
 
 [[package]]
 name = "naga"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd0dd362bf26c0ffdd143df6da66a25d287e196eff482f117771010b207ad163"
+checksum = "a616d2fb8c89516ac2723a581f69d6c18576046bed761bd6b305e5618e6ae130"
 dependencies = [
  "arrayvec",
  "bit-set 0.10.0",
@@ -5061,7 +5127,7 @@ dependencies = [
  "cfg_aliases",
  "codespan-reporting",
  "half",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "indexmap",
  "libm",
  "log",
@@ -5076,11 +5142,11 @@ dependencies = [
 
 [[package]]
 name = "naga-types"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "14474170feb673cfb18b3565111a9869797cc1d290fb9ec969c53f5e1e231c6d"
+checksum = "590afbf58a6f4f62873cd5cff4468061844bafa1cdf399cc954537c22d768d49"
 dependencies = [
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "indexmap",
  "rustc-hash 1.1.0",
  "thiserror 2.0.21",
@@ -5118,9 +5184,9 @@ dependencies = [
 
 [[package]]
 name = "nix"
-version = "0.32.0"
+version = "0.31.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc"
+checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if",
@@ -5151,6 +5217,35 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "df9761775871bdef83bee530e60050f7e54b1105350d6884eb0fb4f46c2f9405"
 dependencies = [
  "memchr",
+]
+
+[[package]]
+name = "notify"
+version = "9.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5482d5bd11b91a337521980e5d52fe115bdccfb4c217099daaf0abd69159dc4e"
+dependencies = [
+ "bitflags 2.13.2",
+ "inotify",
+ "kqueue",
+ "libc",
+ "log",
+ "mio",
+ "notify-types",
+ "objc2-core-foundation",
+ "objc2-core-services",
+ "walkdir",
+ "windows-sys 0.61.2",
+ "xxhash-rust",
+]
+
+[[package]]
+name = "notify-types"
+version = "2.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cbd044e85df3d939d8e32a1c35a3b737c7d0a4eeb7acd737bd207644e00f4e5f"
+dependencies = [
+ "bitflags 2.13.2",
 ]
 
 [[package]]
@@ -5445,6 +5540,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "objc2-core-services"
+version = "0.3.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "583300ad934cba24ff5292aee751ecc070f7ca6b39a574cc21b7b5e588e06a0b"
+dependencies = [
+ "libc",
+ "objc2-core-foundation",
+]
+
+[[package]]
 name = "objc2-core-text"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5685,9 +5790,9 @@ dependencies = [
 
 [[package]]
 name = "openssl-probe"
-version = "0.2.2"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
+checksum = "7c87def4c32ab89d880effc9e097653c8da5d6ef28e6b539d313baaacfbafcbe"
 
 [[package]]
 name = "option-ext"
@@ -5716,9 +5821,9 @@ dependencies = [
 
 [[package]]
 name = "ordered-float"
-version = "5.5.1"
+version = "5.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7f59006ce1e204c30956638535b74d317bca99477b9356dfaec54c37f6f600ab"
+checksum = "8c7c9e0d9b23589f26070720bac724174bfec1083e82f7854cdd0267518343c0"
 dependencies = [
  "num-traits",
 ]
@@ -5735,12 +5840,12 @@ dependencies = [
 
 [[package]]
 name = "os_pipe"
-version = "1.2.4"
+version = "1.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "54a351c59c9045dfd196da7bc84279dbe6d891c2fc0bb19b988de169dd60f1c9"
+checksum = "7d8fae84b431384b68627d0f9b3b1245fcf9f46f6c0e3dc902e9dce64edd1967"
 dependencies = [
  "libc",
- "windows-sys 0.101.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -5769,14 +5874,14 @@ dependencies = [
  "libc",
  "redox_syscall 0.5.18",
  "smallvec",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
 name = "parlance"
-version = "0.1.2"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d4dcf6494b3c3efb17296ea83ed6b0040d857785b2806e66d61ef3f73f5e03ef"
+checksum = "73072a9470554c8e794778acece2312661218aaabb635600957d952cf01c716e"
 
 [[package]]
 name = "pdf-writer"
@@ -5932,29 +6037,29 @@ checksum = "5be167a7af36ee22fe3115051bc51f6e6c7054c9348e28deb4f49bd6f705a315"
 
 [[package]]
 name = "pin-project"
-version = "1.2.0"
+version = "1.1.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6c2123f4708bbd422630a6dae7c03f678b1ce1f1c99e4c4b3beac69c8174cc9"
+checksum = "2466b2336ed02bcdca6b294417127b90ec92038d1d5c4fbeac971a922e0e0924"
 dependencies = [
  "pin-project-internal",
 ]
 
 [[package]]
 name = "pin-project-internal"
-version = "1.2.0"
+version = "1.1.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "358938fd6df944c1e44bb328b60fb275f13c804aac47ba26a1165d45a3f87756"
+checksum = "c96395f0a926bc13b1c17622aaddda1ecb55d49c8f1bf9777e4d877800a43f8b"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 2.0.119",
 ]
 
 [[package]]
 name = "pin-project-lite"
-version = "0.2.19"
+version = "0.2.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
+checksum = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
 
 [[package]]
 name = "piper"
@@ -6016,9 +6121,9 @@ checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
 
 [[package]]
 name = "plist"
-version = "1.10.5"
+version = "1.10.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb7a42747bbcc4374e6922a15040dccacf720e4ce48a77e668f7116b9aa19a0a"
+checksum = "327a4cb2ad49dc48adfdc9da89e22c64d488b508c67a044d71ba729e4521a285"
 dependencies = [
  "base64 0.23.1",
  "indexmap",
@@ -6055,16 +6160,16 @@ dependencies = [
 
 [[package]]
 name = "polling"
-version = "3.12.0"
+version = "3.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7ef68681b8567f8908e84dbaf3e0ca8d6200671d9c4b6b791b6ced20341465bb"
+checksum = "5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218"
 dependencies = [
  "cfg-if",
  "concurrent-queue",
  "hermit-abi",
  "pin-project-lite",
  "rustix 1.1.6",
- "windows-sys 0.101.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -6075,9 +6180,9 @@ checksum = "2f3a9f18d041e6d0e102a0a46750538147e5e8992d3b4873aaafee2520b00ce3"
 
 [[package]]
 name = "pollster"
-version = "1.0.3"
+version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7e9b9cf600136f5b976fbc5727d58c26e1ecab8ee23088d44ef1c7af793550ab"
+checksum = "bc6355899e1c9462875b6757c79f3caa011a1fdae12bbb1a2e72dd1f234f8336"
 
 [[package]]
 name = "polycool"
@@ -6105,9 +6210,9 @@ dependencies = [
 
 [[package]]
 name = "postcard"
-version = "1.2.0"
+version = "1.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5431b3dcfdf6d1985c87d11f267a171c0dec0a8cd544c6727b747d36365f1fca"
+checksum = "6764c3b5dd454e283a30e6dfe78e9b31096d9e32036b5d1eaac7a6119ccb9a24"
 dependencies = [
  "cobs",
  "embedded-io 0.4.0",
@@ -6193,7 +6298,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8530004ccb15eae51c7e40009fbe317f341f804db54dc033eec1c50be28cfa0"
 dependencies = [
  "bit-set 0.11.1",
- "bit-vec 0.10.2",
+ "bit-vec 0.10.1",
  "bitflags 2.13.2",
  "chacha20",
  "core_detect",
@@ -6262,7 +6367,7 @@ dependencies = [
  "pin-project-lite",
  "quinn-proto",
  "quinn-udp",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "rustls",
  "socket2",
  "thiserror 2.0.21",
@@ -6284,7 +6389,7 @@ dependencies = [
  "rand",
  "rand_pcg",
  "ring",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "rustls",
  "rustls-pki-types",
  "slab",
@@ -6331,9 +6436,9 @@ checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 
 [[package]]
 name = "rand"
-version = "0.10.4"
+version = "0.10.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+checksum = "65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af"
 dependencies = [
  "chacha20",
  "getrandom 0.4.3",
@@ -6357,9 +6462,9 @@ checksum = "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
 
 [[package]]
 name = "rand_pcg"
-version = "0.10.3"
+version = "0.10.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eb95882a1e14462c69aea9984bb261293ccfe6022ef8de0eda18bd5afb0052df"
+checksum = "caa0f4137e1c0a72f4c651489402276c8e8e1cf081f3b0ba156d2cbeef09e86a"
 dependencies = [
  "rand_core 0.10.1",
 ]
@@ -6494,9 +6599,9 @@ dependencies = [
 
 [[package]]
 name = "redox_syscall"
-version = "0.9.5"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "580c875845b41ecb1564ad1ae4703044cef774145e3d7a94dc2b3fa7c97868fd"
+checksum = "737970939a87c6fa31e7acad13307bccbb017a073b695b6089a2c484f929e20e"
 dependencies = [
  "bitflags 2.13.2",
 ]
@@ -6513,9 +6618,9 @@ dependencies = [
 
 [[package]]
 name = "regex"
-version = "1.13.2"
+version = "1.13.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857"
+checksum = "f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d"
 dependencies = [
  "aho-corasick",
  "memchr",
@@ -6525,9 +6630,9 @@ dependencies = [
 
 [[package]]
 name = "regex-automata"
-version = "0.4.19"
+version = "0.4.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158"
+checksum = "ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2"
 dependencies = [
  "aho-corasick",
  "memchr",
@@ -6536,9 +6641,9 @@ dependencies = [
 
 [[package]]
 name = "regex-syntax"
-version = "0.8.12"
+version = "0.8.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
+checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
 name = "renderdoc-sys"
@@ -6671,9 +6776,9 @@ checksum = "08d43f7aa6b08d49f382cde6a7982047c3426db949b1424bc4b7ec9ae12c6ce2"
 
 [[package]]
 name = "rustc-hash"
-version = "2.1.4"
+version = "2.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ca420ddf5554e546a707e0ecb8bd311d505ee00b40982a7064b8bdc48aa59336"
+checksum = "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d"
 
 [[package]]
 name = "rustc_version"
@@ -6722,9 +6827,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.48"
+version = "0.23.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
+checksum = "48e13bd8c0e9365c43cfa5c9e8f9ad49d3c8444926c9aac819e0e4dc503c8fdf"
 dependencies = [
  "aws-lc-rs",
  "log",
@@ -6750,9 +6855,9 @@ dependencies = [
 
 [[package]]
 name = "rustls-pki-types"
-version = "1.16.0"
+version = "1.15.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "102f35f7de7b06d8c61f1cff6592f5253e0dea431c74867aad5dfd70f44663fb"
+checksum = "2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96"
 dependencies = [
  "web-time",
  "zeroize",
@@ -6787,9 +6892,9 @@ checksum = "eec689c0bc40ff2458a5977b6619cb718087084a18e02a131c599b62d05e1a5f"
 
 [[package]]
 name = "rustls-webpki"
-version = "0.103.17"
+version = "0.103.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e3a0760a887c14823fca5a1c970b01d47c328c696c0c64829d1df50e8f853fd5"
+checksum = "4443b1b6d39d7c663139942cc4558262562d2c84123bb6282ef177009ca8b281"
 dependencies = [
  "aws-lc-rs",
  "ring",
@@ -6829,9 +6934,9 @@ checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
 
 [[package]]
 name = "ryu-js"
-version = "1.0.4"
+version = "1.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1f232fd0249f55adbe7f15bee58bbbd3d40708000b84e6482066d2ba599e08a9"
+checksum = "04d056b875a9d2e6cb9a61d127afee9ac5999b9f87bcb32079d1318e505be714"
 
 [[package]]
 name = "same-file"
@@ -6946,7 +7051,7 @@ checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -6981,7 +7086,7 @@ checksum = "8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -7040,9 +7145,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.3"
+version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
+checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
 dependencies = [
  "cfg-if",
  "cpufeatures 0.3.1",
@@ -7337,9 +7442,9 @@ dependencies = [
 
 [[package]]
 name = "smallvec"
-version = "1.16.6"
+version = "1.16.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
+checksum = "f9395f0f0eee849a9b707b2f06bb92a6a422090e2123bb2ef8e87a0e61892a8e"
 dependencies = [
  "serde",
 ]
@@ -7505,7 +7610,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "38803281d1c23166c5ebcb455439a5d2afe711cc909cf88af72448c297756ad6"
 dependencies = [
  "kurbo",
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
  "skrifa 0.42.1",
  "write-fonts 0.48.1",
 ]
@@ -7549,9 +7654,9 @@ dependencies = [
 
 [[package]]
 name = "syn"
-version = "3.0.10"
+version = "3.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
+checksum = "8593e8e72159ed2257d083c7a454a85cbf854f37a0966d8d483aff8c8a3ebcee"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -7575,7 +7680,7 @@ checksum = "901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -7706,7 +7811,7 @@ checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -7815,9 +7920,9 @@ dependencies = [
 
 [[package]]
 name = "tinystr"
-version = "0.8.5"
+version = "0.8.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a"
+checksum = "b1e27c91459209c2986af3dcf603a5a74a4368754ce37414f59acc971167f643"
 dependencies = [
  "displaydoc",
  "serde_core",
@@ -7853,9 +7958,9 @@ dependencies = [
 
 [[package]]
 name = "tokio"
-version = "1.54.1"
+version = "1.53.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+checksum = "e95f91fcc7a621e8b030f6aa23c71fe9838ae2fb4d8118b75602a328f5144044"
 dependencies = [
  "bytes",
  "libc",
@@ -7915,9 +8020,9 @@ dependencies = [
 
 [[package]]
 name = "toml_edit"
-version = "0.25.21+spec-1.1.0"
+version = "0.25.15+spec-1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4"
+checksum = "1340ea94a5856333492c9064b02c778b191dd2c853778d9609debdcdfea3a614"
 dependencies = [
  "indexmap",
  "serde_core",
@@ -8043,7 +8148,7 @@ version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cb30dbbd9036155e74adad6812e9898d03ec374946234fbcebd5dfc7b9187b90"
 dependencies = [
- "rustc-hash 2.1.4",
+ "rustc-hash 2.1.3",
 ]
 
 [[package]]
@@ -8101,9 +8206,9 @@ checksum = "0b993bddc193ae5bd0d623b49ec06ac3e9312875fdae725a975c51db1cc1677f"
 
 [[package]]
 name = "unicode-ident"
-version = "1.0.27"
+version = "1.0.26"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+checksum = "d245f478577f809a851594d02313b640fb437e0bb33866753cff937863096954"
 
 [[package]]
 name = "unicode-linebreak"
@@ -8122,15 +8227,15 @@ dependencies = [
 
 [[package]]
 name = "unicode-properties"
-version = "0.1.5"
+version = "0.1.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "993ad287eb20e8ba755312801cfe1413e0f25d604075863acaddca10b04c1833"
+checksum = "7df058c713841ad818f1dc5d3fd88063241cc61f49f5fbea4b951e8cf5a8d71d"
 
 [[package]]
 name = "unicode-script"
-version = "0.5.9"
+version = "0.5.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa04c955db05429d464c74d495c1ee677e1866e783a4c3747f9c0cef7756cabf"
+checksum = "383ad40bb927465ec0ce7720e033cb4ca06912855fc35db31b5755d0de75b1ee"
 
 [[package]]
 name = "unicode-segmentation"
@@ -8140,9 +8245,9 @@ checksum = "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
 
 [[package]]
 name = "unicode-width"
-version = "0.2.3"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557"
+checksum = "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254"
 
 [[package]]
 name = "untrusted"
@@ -8158,9 +8263,9 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "ureq"
-version = "3.5.2"
+version = "3.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ac5cecf619ca81f66a96482db09687c9f7465af65f4300a8c30cca05bd5a59d"
+checksum = "cde93ff05758a36a851a398a772b0b79a82fbe3c186a46f2696baaeaf84c966b"
 dependencies = [
  "base64 0.23.1",
  "flate2",
@@ -8176,9 +8281,9 @@ dependencies = [
 
 [[package]]
 name = "ureq-proto"
-version = "0.7.1"
+version = "0.6.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "622dce33c252115466d83f63e9744a18f12b4406aae51a01c15ad8fcf1185eb3"
+checksum = "841583fc36089d7d59419568ae157f43a5a03a2e5a81ba87c77d1596ef46e922"
 dependencies = [
  "base64 0.23.1",
  "http",
@@ -8188,9 +8293,9 @@ dependencies = [
 
 [[package]]
 name = "url"
-version = "2.5.9"
+version = "2.5.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a"
+checksum = "ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed"
 dependencies = [
  "form_urlencoded",
  "idna",
@@ -8219,12 +8324,9 @@ dependencies = [
 
 [[package]]
 name = "utf16_iter"
-version = "1.1.0"
+version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c7de35d9d8757dbc1f5125dc8b51438c68b4430546a735c3a9b91aaaaf9a18a"
-dependencies = [
- "utf_types",
-]
+checksum = "c8232dd3cdaed5356e0f716d285e4b40b932ac434100fe9b7e0e8e935b9e6246"
 
 [[package]]
 name = "utf8-zero"
@@ -8234,49 +8336,19 @@ checksum = "b8c0a043c9540bae7c578c88f91dda8bd82e59ae27c21baca69c8b191aaf5a6e"
 
 [[package]]
 name = "utf8_iter"
-version = "1.1.0"
+version = "1.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "af3bd9d3e571c26fcce9d033b87ea5ab061b8d2ffe9b7a5675d810d68f03edf0"
-dependencies = [
- "utf_types",
-]
-
-[[package]]
-name = "utf_types"
-version = "1.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6"
+checksum = "b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be"
 
 [[package]]
 name = "uuid"
-version = "1.29.3"
+version = "1.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64"
+checksum = "97277d36b9c3ace13e58fa6e753f8b0bbbf302a18dd193240d70f9e29681059a"
 dependencies = [
  "js-sys",
  "serde_core",
  "wasm-bindgen",
-]
-
-[[package]]
-name = "vectorcraft-geom"
-version = "0.18.0"
-source = "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e"
-dependencies = [
- "kurbo",
- "serde",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "vectorcraft-pathops"
-version = "0.18.0"
-source = "git+https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b8788ebcb420d69449199cbdf323888d27e"
-dependencies = [
- "kurbo",
- "linesweeper",
- "thiserror 2.0.21",
- "vectorcraft-geom",
 ]
 
 [[package]]
@@ -8304,7 +8376,7 @@ dependencies = [
  "bytemuck",
  "crossbeam-channel",
  "glifo",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "ordered-channel",
  "png 0.18.1",
  "rayon",
@@ -8314,9 +8386,9 @@ dependencies = [
 
 [[package]]
 name = "verifysign"
-version = "1.1.2"
+version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6efd25aadc22c756a9012267fae0b130278d335d6ceb512ec02ce82029b5ca9"
+checksum = "6acfcc42a8d44f340d001193d97ef56bf33210b51ad760ae8308c97d5241ca51"
 dependencies = [
  "core-foundation 0.10.1",
  "windows-sys 0.61.2",
@@ -8345,9 +8417,9 @@ dependencies = [
 
 [[package]]
 name = "walkdir"
-version = "2.5.1"
+version = "2.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b42e295b7452c4604982280d8586001fcad9b8b201cac67bca9771e7a7475403"
+checksum = "29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b"
 dependencies = [
  "same-file",
  "winapi-util",
@@ -8379,11 +8451,12 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen"
-version = "0.2.130"
+version = "0.2.129"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c"
+checksum = "9bb54f33acc68fd454578d9820b0bde1a1a3d17aa17bb7b6595806d02886d409"
 dependencies = [
  "cfg-if",
+ "once_cell",
  "rustversion",
  "wasm-bindgen-macro",
  "wasm-bindgen-shared",
@@ -8391,9 +8464,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen-futures"
-version = "0.4.80"
+version = "0.4.79"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5e14e0327cb5368ad60ccb22d04a9827a693c95a926d8d125e9fa39e0baec501"
+checksum = "3cbab34de2d982e9b48e18d216d04c4a6f641066ff19ffb699980f591ee3610e"
 dependencies = [
  "js-sys",
  "tokio",
@@ -8402,9 +8475,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen-macro"
-version = "0.2.130"
+version = "0.2.129"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9"
+checksum = "2e29d0c35b16e224a7eeb5cd2d25e3e1968fbd65604117b44d3b789d00ee8535"
 dependencies = [
  "quote",
  "wasm-bindgen-macro-support",
@@ -8412,22 +8485,22 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen-macro-support"
-version = "0.2.130"
+version = "0.2.129"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a"
+checksum = "6f501a8bc3719dba86ef8ae4728879c08001bea749eb1333ac5b91e040e2a6b7"
 dependencies = [
  "bumpalo",
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
  "wasm-bindgen-shared",
 ]
 
 [[package]]
 name = "wasm-bindgen-shared"
-version = "0.2.130"
+version = "0.2.129"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e"
+checksum = "23f0c9c52aa7cd7d77769a4cfe2a9adb1b331f489a41d912ce14513d5ab995c6"
 dependencies = [
  "unicode-ident",
 ]
@@ -8571,9 +8644,9 @@ dependencies = [
 
 [[package]]
 name = "web-sys"
-version = "0.3.107"
+version = "0.3.106"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d7d179596ff5ec0f6de4db64d54011bde6289cc49603d3a6e4ce3f329207ab88"
+checksum = "88261b9deccee56594c11a3460c462c41f58d148598fe70ad77070126a68aba4"
 dependencies = [
  "js-sys",
  "wasm-bindgen",
@@ -8591,9 +8664,9 @@ dependencies = [
 
 [[package]]
 name = "webbrowser"
-version = "1.2.8"
+version = "1.2.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "13b31216ad837f3f4062538be333d8431d37c11832ef86924a3d0ad50defdc2f"
+checksum = "fe8d20d0214027baf11b8b0cc307c1da7657d8f4db9aa956f7de27a6fb1acbd5"
 dependencies = [
  "jni",
  "log",
@@ -8607,18 +8680,18 @@ dependencies = [
 
 [[package]]
 name = "webpki-root-certs"
-version = "1.0.12"
+version = "1.0.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "293198dcebfb821155b5092ab94b5a82ff180eddd7241df3bd6e66a4ffd1a585"
+checksum = "e49d0e65abc00c142e8f9428da991da9f1a250c39be97459901eb12b9b49f62a"
 dependencies = [
  "rustls-pki-types",
 ]
 
 [[package]]
 name = "webpki-roots"
-version = "1.0.12"
+version = "1.0.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7265c9301c16a8711c992c2d8da90ee77ef54b1ed51482d6dfeb00dc756b1297"
+checksum = "f5f280bbb2b287bc8e7de7e3852945a0ff50d1bbcb5ed42b6c7a568c546df171"
 dependencies = [
  "rustls-pki-types",
 ]
@@ -8631,9 +8704,9 @@ checksum = "a28ac98ddc8b9274cb41bb4d9d4d5c425b6020c50c46f25559911905610b4a88"
 
 [[package]]
 name = "wgpu"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "146fc3d654250e6207921a66c87534c621bc886c70df83dcf466c1d66813810e"
+checksum = "527ccdf43dd5b2e8676eed9984ce00e2bbb0a1b85b70c1969dcb6cd2eb55ab9e"
 dependencies = [
  "arrayvec",
  "bitflags 2.13.2",
@@ -8641,7 +8714,7 @@ dependencies = [
  "cfg-if",
  "cfg_aliases",
  "document-features",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "js-sys",
  "log",
  "naga",
@@ -8661,9 +8734,9 @@ dependencies = [
 
 [[package]]
 name = "wgpu-core"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ad661da2ee99f208c30090b585284b2ab5b8bf2358ddf2d2215592808ec62f1a"
+checksum = "14c018fce9b6270aa203c2fdd56f3cce996713534bd757e4ea58c8560b121f14"
 dependencies = [
  "arrayvec",
  "bit-set 0.10.0",
@@ -8672,7 +8745,7 @@ dependencies = [
  "bytemuck",
  "cfg_aliases",
  "document-features",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "indexmap",
  "log",
  "naga",
@@ -8696,45 +8769,45 @@ dependencies = [
 
 [[package]]
 name = "wgpu-core-deps-apple"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7d3f2f24aee039ffe9ef527300daf6b7428c58edeefdaa1700f4fa0fd754df16"
+checksum = "061f3d319a40d39d00b1ecc2c33b89fe21d4e6fe01859df3500a3a8ecccd6b68"
 dependencies = [
  "wgpu-hal",
 ]
 
 [[package]]
 name = "wgpu-core-deps-emscripten"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "55ccf093bd215ae9dc4f96df293e675513ac1f2569f8293a2911cc34ca3505d1"
+checksum = "d98b86cf4abf524a902dd35f18ca6a3f08fc2ae9847c8f10b48e30491b1f0b86"
 dependencies = [
  "wgpu-hal",
 ]
 
 [[package]]
 name = "wgpu-core-deps-wasm"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b20f43aeb9962d05e61e3ccb717e2e27ba1b04e979d4ca7e361384f8ee03db56"
+checksum = "d260ca2ca8adc654f513a869bf3cac0b47f5b8d3f87803d6942015f8de597aae"
 dependencies = [
  "wgpu-hal",
 ]
 
 [[package]]
 name = "wgpu-core-deps-windows-linux-android"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1331b08fa2362c5d454eccc4448e6e4f01eccfea569a00e310adbfc4415f2bdc"
+checksum = "7586165fd5f6d881cb9ce4bb71f40d6caab2c0f1837e3fc1d9788a197fb6004f"
 dependencies = [
  "wgpu-hal",
 ]
 
 [[package]]
 name = "wgpu-hal"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a57452fe453658e141aafdb09de1028afa498805fab518238ddf372a518813ff"
+checksum = "b6b7fb58561a792bc237628ba0792e332de418fefe145f13b5ed8201e6d52f58"
 dependencies = [
  "android_system_properties",
  "arrayvec",
@@ -8748,7 +8821,7 @@ dependencies = [
  "glow",
  "glutin_wgl_sys",
  "gpu-allocator",
- "hashbrown 0.17.2",
+ "hashbrown 0.17.1",
  "js-sys",
  "khronos-egl",
  "libc",
@@ -8788,9 +8861,9 @@ dependencies = [
 
 [[package]]
 name = "wgpu-naga-bridge"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "44a62ead68aad7cd40ac9e2cd2b8ec64f32dfbad2765f429b9fb74b8b735869f"
+checksum = "d2f62e73117bb7a62bfd9c5a5841438a823f6566c6442a808ee269d2d055c081"
 dependencies = [
  "naga",
  "wgpu-types",
@@ -8798,9 +8871,9 @@ dependencies = [
 
 [[package]]
 name = "wgpu-types"
-version = "30.0.2"
+version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a9f6ee0bd50f5ab79fb8c25e3f33afb27126f034af4ba5909c7a0967058659e6"
+checksum = "99dad6f1fbdbbdb4c278a6508b059d44688f5cebddf78d005a46a31340269286"
 dependencies = [
  "bitflags 2.13.2",
  "bytemuck",
@@ -8856,7 +8929,7 @@ checksum = "b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb"
 dependencies = [
  "windows-implement",
  "windows-interface",
- "windows-link 0.2.1",
+ "windows-link",
  "windows-result",
  "windows-strings",
 ]
@@ -8868,7 +8941,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e1d6f90251fe18a279739e78025bd6ddc52a7e22f921070ccdc67dde84c605cb"
 dependencies = [
  "windows-core",
- "windows-link 0.2.1",
+ "windows-link",
  "windows-threading",
 ]
 
@@ -8901,19 +8974,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
 
 [[package]]
-name = "windows-link"
-version = "0.101.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
-
-[[package]]
 name = "windows-numerics"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26"
 dependencies = [
  "windows-core",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -8922,7 +8989,7 @@ version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "02752bf7fbdcce7f2a27a742f798510f3e5ad88dbe84871e5168e2120c3d5720"
 dependencies = [
- "windows-link 0.2.1",
+ "windows-link",
  "windows-result",
  "windows-strings",
 ]
@@ -8933,7 +9000,7 @@ version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5"
 dependencies = [
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -8942,7 +9009,7 @@ version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091"
 dependencies = [
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -8969,16 +9036,7 @@ version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
 dependencies = [
- "windows-link 0.2.1",
-]
-
-[[package]]
-name = "windows-sys"
-version = "0.101.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
-dependencies = [
- "windows-link 0.101.0",
+ "windows-link",
 ]
 
 [[package]]
@@ -9003,7 +9061,7 @@ version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3949bd5b99cafdf1c7ca86b43ca564028dfe27d66958f2470940f73d86d75b37"
 dependencies = [
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -9106,9 +9164,9 @@ dependencies = [
 
 [[package]]
 name = "winnow"
-version = "1.0.5"
+version = "1.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
+checksum = "23b97319f7b8343df12cc98938e5c3eb436064524c8d2b4e30a1d3a36eecdf81"
 dependencies = [
  "memchr",
 ]
@@ -9163,12 +9221,12 @@ checksum = "9ef0ffc427f045c0cc9ebffd6f4f91153dcd2a1547b5c3c29ee3f541e16e95c6"
 
 [[package]]
 name = "winx"
-version = "0.36.5"
+version = "0.36.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "18e241e21bf0690cf99541caedf959c02c24f36f0bafec8f142ed4e6505ba774"
+checksum = "3f3fd376f71958b862e7afb20cfe5a22830e1963462f3a17f49d82a6c1d1f42d"
 dependencies = [
  "bitflags 2.13.2",
- "windows-sys 0.101.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -9179,9 +9237,9 @@ checksum = "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e"
 
 [[package]]
 name = "wl-clipboard-rs"
-version = "0.9.5"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "959c7ac3b8afde864f7a7448ac16f29b2b83350b7eccbf77fb781c3999aa6848"
+checksum = "4d7888ccd4896447b2d14d3a9350a85df2aeb6f181e2e7a31349d104ac46cac1"
 dependencies = [
  "libc",
  "log",
@@ -9197,7 +9255,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "arboard",
  "block2 0.6.2",
@@ -9230,7 +9288,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-cli"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-zip",
  "image",
@@ -9248,11 +9306,11 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-control-key"
-version = "0.20.1"
+version = "0.20.2"
 
 [[package]]
 name = "wordcraft-doc"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "base64 0.23.1",
  "craft-codepage",
@@ -9268,7 +9326,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-docbin"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "cfb",
  "craft-doc-binary",
@@ -9280,7 +9338,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-docx"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "base64 0.23.1",
  "cfb",
@@ -9299,7 +9357,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-engine"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "cfb",
  "chrono",
@@ -9337,7 +9395,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-fonts"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "brotli-decompressor 5.0.3",
  "harfrust 0.15.0",
@@ -9352,7 +9410,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-formats"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "chardetng",
  "chrono",
@@ -9382,7 +9440,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-geom"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-image-codecs",
  "craft-tiff",
@@ -9392,7 +9450,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-layout"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-metafile",
  "craft-proof",
@@ -9413,7 +9471,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-mcp"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft",
  "craft-mcp-server",
@@ -9428,7 +9486,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-pdf"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "chrono",
  "craft-metafile",
@@ -9449,7 +9507,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-render"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-metafile",
  "image",
@@ -9463,7 +9521,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-ui-egui"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "cfb",
  "chrono",
@@ -9497,7 +9555,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-validate"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft-image-codecs",
  "craft-tiff",
@@ -9512,7 +9570,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-web"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "craft",
  "eframe",
@@ -9532,7 +9590,7 @@ dependencies = [
 
 [[package]]
 name = "wordcraft-zotero"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "log",
  "proptest",
@@ -9587,11 +9645,11 @@ dependencies = [
 
 [[package]]
 name = "wuff"
-version = "0.2.10"
+version = "0.2.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6a992b57b3d1ee972b2e3fd9225e44793104d49818836dd812d5459187712dd"
+checksum = "200a7b806377b65f1ff9a985874332f15357c87e5dd7855f35f06dade95b8b3d"
 dependencies = [
- "brotli-decompressor 6.4.2",
+ "brotli-decompressor 5.0.3",
  "bytes",
  "flate2",
 ]
@@ -9655,9 +9713,9 @@ dependencies = [
 
 [[package]]
 name = "xattr"
-version = "1.7.0"
+version = "1.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "963d6fab92d5504b971dc8bd90ca743c2575e590bc8071ea5bc571598667ae08"
+checksum = "32e45ad4206f6d2479085147f02bc2ef834ac85886624a23575ae137c8aa8156"
 dependencies = [
  "libc",
  "rustix 1.1.6",
@@ -9707,9 +9765,9 @@ dependencies = [
 
 [[package]]
 name = "xcursor"
-version = "0.3.12"
+version = "0.3.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "083a6e8d274c0502e7dc9b37f9bc26fdaf666efc9002c38815ea50d19a179aac"
+checksum = "163b33ed8786455e2fa5d72f554057ce3f3182425434f756cd39c99839d88e23"
 
 [[package]]
 name = "xkbcommon-dl"
@@ -9750,17 +9808,23 @@ checksum = "9440ea3e5aeabb0ac63af70daf835274065238cdd0cec83418f417eae38bacee"
 
 [[package]]
 name = "xtask"
-version = "0.20.1"
+version = "0.20.2"
 dependencies = [
  "serde",
  "serde_json",
 ]
 
 [[package]]
-name = "yeslogic-fontconfig-sys"
-version = "6.0.2"
+name = "xxhash-rust"
+version = "0.8.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b2232035104db97d8ded0e24a20d6ba61a0f904e5830d437f411d9a499336224"
+checksum = "40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5"
+
+[[package]]
+name = "yeslogic-fontconfig-sys"
+version = "6.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1d8b8abf912b9a29ff112e1671c97c33636903d13a69712037190e6805af4f76"
 dependencies = [
  "dlib",
  "once_cell",
@@ -9786,7 +9850,7 @@ checksum = "ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
  "synstructure",
 ]
 
@@ -9858,7 +9922,7 @@ dependencies = [
  "proc-macro-crate",
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
  "zbus_names",
  "zvariant",
  "zvariant_utils",
@@ -9866,9 +9930,9 @@ dependencies = [
 
 [[package]]
 name = "zbus_names"
-version = "4.3.5"
+version = "4.3.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "812a12be4ead7a59e18ea8f047d08add0066b73bc62fc1467066a2472ae088dd"
+checksum = "d8bf88b4a3ff53e883001e0e0115b297a9d53c31b9c1edd2bfdd853e3428624e"
 dependencies = [
  "serde",
  "winnow",
@@ -9889,27 +9953,27 @@ dependencies = [
 
 [[package]]
 name = "zcheapstr"
-version = "1.4.0"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2da34e7164b75d803c3197b86e6cf61b874106fbd472c5082575a8bc5fbd0907"
+checksum = "d1afec51604565183aeb5c54c20aeab286120d4e4460f7f76e3e8bb8c0d99473"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "zerocopy"
-version = "0.8.66"
+version = "0.8.61"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a"
+checksum = "879fb705ce98c32e41ebdb970fbe1204f8492423b314c6ab0354c3e7b5542866"
 dependencies = [
  "zerocopy-derive",
 ]
 
 [[package]]
 name = "zerocopy-derive"
-version = "0.8.66"
+version = "0.8.61"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94"
+checksum = "708882a28301d604fa039cc7727607a98d04c4b86dc76ec9cc683f805d709759"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -9933,15 +9997,15 @@ checksum = "f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
  "synstructure",
 ]
 
 [[package]]
 name = "zeroize"
-version = "1.9.2"
+version = "1.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
+checksum = "e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879"
 dependencies = [
  "zeroize_derive",
 ]
@@ -9991,7 +10055,7 @@ checksum = "c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
 ]
 
 [[package]]
@@ -10010,28 +10074,25 @@ dependencies = [
 
 [[package]]
 name = "zip"
-version = "9.9.0"
+version = "9.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "07db37dec4a7c468df4723fba4cadb4822d1d0f10dbea367100b6a6881b2a9c9"
+checksum = "2886b00003a72c4ccee3f42cfc34908d33b2508a74d827dc2a4244706475c704"
 dependencies = [
- "constant_time_eq",
  "crc32fast",
  "flate2",
  "getrandom 0.4.3",
  "indexmap",
- "libc",
  "memchr",
  "nix",
  "typed-path",
  "windows-sys 0.61.2",
- "zeroize",
 ]
 
 [[package]]
 name = "zlib-rs"
-version = "0.6.9"
+version = "0.6.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac"
+checksum = "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112"
 
 [[package]]
 name = "zmij"
@@ -10053,9 +10114,9 @@ dependencies = [
 
 [[package]]
 name = "zune-core"
-version = "0.5.4"
+version = "0.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c1a65ee146f41cb456b005bc898af3ab1495ded4ee61ac3637103f40ccacac18"
+checksum = "d56377fd46368984a170bc5aac5567e52ca5da874caa60bea39fcbca78fb658b"
 
 [[package]]
 name = "zune-inflate"
@@ -10086,9 +10147,9 @@ dependencies = [
 
 [[package]]
 name = "zvariant"
-version = "5.15.1"
+version = "5.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "80bf6d6cd6a4b601acb64cfb8284cdc643fcfa75ef26ae3c46ec8aa4e8a1fbb7"
+checksum = "c1d34c27cc6cdd1f458427519dd6b8612f7b7e3f7b9a0b2355d041dda9869147"
 dependencies = [
  "endi",
  "enumflags2",
@@ -10101,14 +10162,14 @@ dependencies = [
 
 [[package]]
 name = "zvariant_derive"
-version = "5.15.1"
+version = "5.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ef2672456ba1cb54b5eaec136e63135b3c7495fb938e53b28a62e633496d486d"
+checksum = "864155e69b4352db0c7f374917bf45d1e0c8d17659c8b3dbf9795f3673f8c497"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
  "quote",
- "syn 3.0.10",
+ "syn 3.0.6",
  "zvariant_utils",
 ]
 
@@ -10121,7 +10182,7 @@ dependencies = [
  "proc-macro2",
  "quote",
  "serde",
- "syn 3.0.10",
+ "syn 3.0.6",
  "winnow",
 ]
 
@@ -10143,4 +10204,4 @@ source = "git+https://github.com/mocenigo/egui-mine?rev=f88d1266833627a834e677be
 [[patch.unused]]
 name = "hayro"
 version = "0.7.1"
-source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#246572019c1f2f92e004a34a6132c1b4399ed005"
+source = "git+https://github.com/mocenigo/craft-libs-mine?branch=complete-build#2c303b8c17674dfda98ae690507bcbdac433bdcd"
