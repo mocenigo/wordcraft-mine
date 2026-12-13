@@ -78,11 +78,12 @@ objc2-foundation = { version = "0.3", default-features = false, features = ["std
 # unsafe. Same objc2 / objc2-app-kit as above.
 muda = { version = "0.21", default-features = false }
 
+# Upstream's dialog windows (main.rs DialogWindows) hold winit windows.
+winit = { version = "0.30", default-features = false }
+
 [[test]]
 name = "mac_menu_appkit"
 harness = false
-# Upstream's dialog windows (main.rs DialogWindows) hold winit windows.
-winit = { version = "0.30", default-features = false }
 
 [target.'cfg(all(unix, not(any(target_os = "macos", target_os = "linux"))))'.dependencies]
 winit = { version = "0.30", default-features = false, features = ["x11"] }
