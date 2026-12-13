@@ -213,5 +213,4 @@ fn typing_after_a_table_grid_pick_goes_into_the_new_table() {
         let s = &h.state().session;
         assert_eq!(s.doc.para_at(&s.sel.focus).unwrap().text, "Copper", "{how}: the typing went into the first cell");
     }
-    }
 }
