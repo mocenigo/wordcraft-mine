@@ -28,6 +28,8 @@ mod nightly_session;
 #[cfg(target_os = "macos")]
 mod panels;
 mod prefs;
+#[cfg(all(unix, not(target_os = "macos")))]
+mod primary;
 mod process_identity;
 mod profile_root;
 mod region;
@@ -454,6 +456,8 @@ fn services(spool: Spool, intake: FileIntake, nightly: bool) -> Services {
         intake: Some(intake),
         // macOS only: the Paragraph dialog opens as a utility panel in a window of its own.
         paragraph_window: cfg!(target_os = "macos"),
+        #[cfg(all(unix, not(target_os = "macos")))]
+        set_primary_text: Some(Box::new(primary::set)),
         ..Default::default()
     }
 }
