@@ -11,7 +11,7 @@ use wordcraft_doc::{Document, InlineObject, PartKind, Pos, RevisionKind, StoryRe
 
 use super::sel_result;
 use super::tools::{is_turkic, lower_char, upper_char};
-use crate::doc_state::{ColumnBlock, Selection};
+use crate::doc_state::{ColumnBlock, MathEdit, Selection};
 use crate::{CmdError, CmdResult, CommandSpec, Session, p};
 
 #[derive(Clone, PartialEq)]
@@ -23,6 +23,7 @@ struct StateKey {
     pending_at: Option<Pos>,
     column: Option<ColumnBlock>,
     font_gen: u64,
+    math: Option<MathEdit>,
 }
 
 /// Cached result of [`cached_state`] and the session inputs it depends on.
@@ -46,6 +47,7 @@ fn state_key(s: &Session) -> StateKey {
         pending_at: s.pending_at.clone(),
         column: s.column.clone(),
         font_gen: wordcraft_fonts::FontDb::global().generation(),
+        math: s.math.clone(),
     }
 }
 
@@ -56,16 +58,24 @@ pub const SIZES: [f32; 17] = [8.0, 9.0, 10.0, 10.5, 11.0, 12.0, 14.0, 16.0, 18.0
 pub fn specs() -> Vec<CommandSpec> {
     vec![
         CommandSpec::new("format.bold", "Bold", "Home › Font", |s, v| {
+            // In an equation being edited, bold is the math text's (#10462).
+            if s.math.is_some() {
+                return super::equation::bold_at_caret(s, v);
+            }
+            let on = match p::bool(v, "value") {
+                Some(b) => b,
+                None => turns_on(s, shown_bold),
+            };
             // The button formats both plain and complex-script text explicitly.
-            toggle(
-                s,
-                v,
-                shown_bold,
-                |c, on| {
-                    c.bold = Some(on);
-                    c.bold_cs = Some(on);
-                },
-            )
+            let res = apply(s, &|c| {
+                c.bold = Some(on);
+                c.bold_cs = Some(on);
+            })?;
+            // Equations take it in their math text, which is what draws them.
+            if column_rows(s).is_none() {
+                super::equation::bold_selected_equations(s, on)?;
+            }
+            Ok(res)
         })
         .key("Mod+B")
         .params(r#"{"value"?: bool}"#),
@@ -919,7 +929,21 @@ fn reset_char(s: &mut Session, _: &Value) -> CmdResult {
 
 fn char_style(s: &mut Session, v: &Value) -> CmdResult {
     let st = p::req_str(v, "style")?;
-    let id = s.doc.styles.find(st).map(|x| x.id.clone()).ok_or_else(|| CmdError::Params(format!("no style `{st}`")))?;
+    use wordcraft_doc::styles::StyleKind;
+    let style = s.doc.styles.find(st).ok_or_else(|| CmdError::Params(format!("no style `{st}`")))?;
+    // A run's style must be a character style (ECMA-376 §17.3.2.29); a linked paragraph style
+    // gives its character half, as Apply Styles does on part of a paragraph.
+    let linked = || style.linked.as_deref().and_then(|l| s.doc.styles.get(l)).filter(|l| l.kind == StyleKind::Character);
+    let id = match style.kind {
+        StyleKind::Character => style.id.clone(),
+        StyleKind::Paragraph if let Some(l) = linked() => {
+            let id = l.id.clone();
+            // The outer command checks the requested style; check the one applied as well.
+            crate::cmd::protect::check_before(s, "format.charStyle", &json!({"style": id}))?;
+            id
+        }
+        _ => return Err(CmdError::Params(format!("`{st}` is not a character style"))),
+    };
     apply(s, &|c| c.style = Some(id.clone()))
 }
 
@@ -1004,7 +1028,8 @@ fn compute_state(s: &Session) -> Value {
         "fontEastAsia": font_ea,
         "namedEastAsianFont": named_east_asian,
         "size": same(&|r| json!(r.size)),
-        "bold": all.iter().all(shown_bold),
+        // In an equation being edited, the math text's bold at the caret (#10462).
+        "bold": s.math.as_ref().map_or_else(|| all.iter().all(shown_bold), |m| super::equation::bold_shown(s, m)),
         "italic": all.iter().all(shown_italic),
         "underline": all.iter().all(|r| r.underline != Underline::None),
         "underlineColor": same(&|r| json!(r.underline_color.map_or_else(|| "auto".to_string(), |c| c.hex()))),
