@@ -1,10 +1,10 @@
-//! The Paragraph (with its Tabs page), Borders and Shading, Page Setup, Footnote and Endnote, Track Changes Options
-//! and picture Size dialogs as Mac utility panels (`Services::paragraph_window`): the app shows each
-//! in a window of its own, and this ties that window to the document window it was opened from,
-//! as a child window. It moves with that window, stays just above it, goes behind another
-//! document's window with it, and hides while WordCraft is in the background. It is not listed
-//! in the Window menu. Each document window may have its own panels open, but only the frontmost
-//! document's show: the others are hidden until their document comes to the front.
+//! The app's utility panels — Find and Replace (`Services::find_window`) and the Paragraph (with its
+//! Tabs page), Borders and Shading, Page Setup, Footnote and Endnote, Track Changes Options and picture Size dialogs
+//! (`Services::paragraph_window`) — as Mac panels: each is shown in a window of its own, and this ties that window
+//! to the document window it was opened from, as a child window. It moves with that window, stays just above it,
+//! goes behind another document's window with it, and hides while WordCraft is in the background. It is not listed
+//! in the Window menu. Each document window may have its own panels open, but only the frontmost document's show:
+//! the others are hidden until their document comes to the front.
 //!
 //! The one exception to the workspace's no-`unsafe` rule (AGENTS.md names this module): AppKit
 //! marks `addChildWindow:ordered:` unsafe, and nothing else in these bindings ties two windows.
@@ -14,12 +14,20 @@ use objc2_app_kit::{NSApplication, NSWindow, NSWindowOrderingMode};
 use wordcraft_ui_egui::i18n::t;
 
 /// The translated titles of the windows the app shows as utility panels.
-fn panel_titles() -> [&'static str; 6] {
-    [t("Paragraph"), t("Borders and Shading"), t("Page Setup"), t("Footnote and Endnote"), t("Track Changes Options"), t("Size")]
+fn panel_titles() -> [&'static str; 7] {
+    [
+        t("Find and Replace"),
+        t("Paragraph"),
+        t("Borders and Shading"),
+        t("Page Setup"),
+        t("Footnote and Endnote"),
+        t("Track Changes Options"),
+        t("Size"),
+    ]
 }
 
-/// Ties every new panel to the frontmost document window, the one it was opened from, and shows
-/// only that document's panels. Call every frame.
+/// Ties every panel that has no parent yet to the window just below it, the one it was opened
+/// from. Call every frame; it does nothing once they are tied.
 pub fn tie(mtm: MainThreadMarker) {
     let titles = panel_titles();
     // The match is exact: a document window's title always ends in " - WordCraft"

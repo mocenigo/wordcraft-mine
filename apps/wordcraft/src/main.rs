@@ -33,6 +33,8 @@ mod primary;
 mod process_identity;
 mod profile_root;
 mod region;
+#[cfg(target_os = "macos")]
+mod save_sheet;
 
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex, OnceLock};
@@ -69,6 +71,9 @@ struct App {
     fonts: Option<std::rc::Rc<font_panel::FontPanel>>,
     /// The native panels behind the file service the app reaches through `Host::files`.
     panels: FilePanels,
+    /// Shows the Save Changes sheets the app queued (macOS).
+    #[cfg(target_os = "macos")]
+    sheets: save_sheet::Launcher,
     #[cfg(any(target_os = "macos", target_os = "linux"))]
     dialog_windows: Arc<DialogWindows>,
     /// Feeds the files dropped on the window into the app's intake (`Services::intake`), the one
@@ -109,6 +114,7 @@ impl App {
         #[cfg(target_os = "macos")]
         if let Some(mtm) = objc2::MainThreadMarker::new() {
             panels::tie(mtm);
+            self.sheets.show(mtm);
         }
         #[cfg(target_os = "macos")]
         if let Some(menu) = &mut self.native_menu {
@@ -132,6 +138,10 @@ impl App {
             self.app.set_chooser_parents(chooser_parents(frame, &self.dialog_windows));
         }
         self.app.ui(ui);
+        #[cfg(target_os = "macos")]
+        if let Some(mtm) = objc2::MainThreadMarker::new() {
+            self.sheets.show(mtm);
+        }
         self.app.show_print_properties(ui.ctx());
         self.pump_file_panels(frame);
     }
@@ -1052,6 +1062,13 @@ fn main() -> eframe::Result {
                 panel.show(font_panel::Face { family: family.into(), size, bold, italic });
             }));
         }
+        #[cfg(target_os = "macos")]
+        let (save_prompt, sheets) = save_sheet::hook(&ctx);
+        #[cfg(target_os = "macos")]
+        {
+            app.services.save_prompt = Some(save_prompt);
+            app.services.find_window = true;
+        }
         // Drawn by the processor (WARP, llvmpipe; #2221), animations that follow the system stop.
         if let Some(state) = &cc.wgpu_render_state {
             let info = state.adapter.get_info();
@@ -1175,6 +1192,8 @@ fn main() -> eframe::Result {
             fonts,
             app,
             panels,
+            #[cfg(target_os = "macos")]
+            sheets,
             #[cfg(any(target_os = "macos", target_os = "linux"))]
             dialog_windows,
             drops,
@@ -1391,6 +1410,8 @@ mod smoke {
             let drops = intake.sender();
             let session = Session::new(wordcraft_doc::Document::new());
             let app = WordApp::new(session, services(spool.clone(), intake, false)).with_host(host).with_settings(settings.clone());
+            #[cfg(target_os = "macos")]
+            let (_, sheets) = save_sheet::hook(&ctx);
             Run {
                 app: App {
                     #[cfg(target_os = "macos")]
@@ -1399,6 +1420,8 @@ mod smoke {
                     fonts: None,
                     app,
                     panels,
+                    #[cfg(target_os = "macos")]
+                    sheets,
                     #[cfg(any(target_os = "macos", target_os = "linux"))]
                     dialog_windows: Arc::new(DialogWindows::default()),
                     drops,

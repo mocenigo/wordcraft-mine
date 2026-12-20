@@ -8832,6 +8832,7 @@ name = "wordcraft"
 version = "0.21.0"
 dependencies = [
  "arboard",
+ "block2 0.6.2",
  "craft",
  "craft-nightly",
  "craft-proof",
