@@ -1019,6 +1019,8 @@ fn main() -> eframe::Result {
         // The runtime and eframe must agree on the root.
         if windowless_in_app.load(std::sync::atomic::Ordering::Relaxed) {
             spec = spec.windowless_root();
+        } else {
+            spec.frame = frame;
         }
         // PLAN: assumed `wordcraft_ui_egui::ui_fonts` re-exports sh.A10's `app::fonts::ui_fonts` (`mod app` is private; app-hub/shell-w11).
         embed::install(&ctx, spec, &wordcraft_ui_egui::ui_fonts(lang)).map_err(|e| format!("the runtime could not be installed: {e}"))?;
