@@ -180,8 +180,7 @@ pub(crate) fn show(app: &mut WordApp, ui: &mut Ui, body: &PageBody<'_>) {
         .into_iter()
         .map(|corner| body.view.to_doc(corner))
         .collect();
-    let shown = TaskBar::selection(tl!("Formatting").to_string(), &points).show(ui, body.view.rect, |ui, _cx| {
-        ui.multiply_opacity(opacity);
+    let shown = TaskBar::selection(tl!("Formatting").to_string(), &points).opacity(opacity).show(ui, body.view.rect, |ui, _cx| {
         members(app, ui, true);
     });
     // Next frame measures from where this frame's bar actually showed. Measured until now from a
@@ -253,7 +252,6 @@ pub(crate) fn members(app: &mut WordApp, ui: &mut Ui, preview: bool) {
                     let family = st.get("font").and_then(Value::as_str).unwrap_or("").to_string();
                     // The picker keeps its wheel proposal until Commit; the document still supplies the last committed font.
                     let picked = crate::widgets::font_box(ui, app, tl!("Font").to_string(), Bind::given(family));
-                    crate::ribbon::common::painted_ibeam_over(ui, &picked.edit.response);
                     follow_list(app, preview, &picked.preview, |f| Some(("format.font".to_string(), json!({"name": f}))));
                     if let Some(f) = &picked.picked {
                         let _ = app.run("format.font", json!({"name": f}));
@@ -269,7 +267,6 @@ pub(crate) fn members(app: &mut WordApp, ui: &mut Ui, preview: bool) {
                     let (combo, editing) = craft::ui::runtime::edit::watch_gestures(&ui.ctx().clone(), || {
                         ComboBox::new(tl!("Font Size").to_string(), Bind::bound(&mut text).policy(EditPolicy::OnCommit), &sizes).show(ui)
                     });
-                    crate::ribbon::common::painted_ibeam_over(ui, &combo.edit.response);
                     follow_list(app, preview, &combo.preview, |v| {
                         v.trim().parse::<f64>().ok().map(|x| ("format.size".to_string(), json!({"size": x})))
                     });
