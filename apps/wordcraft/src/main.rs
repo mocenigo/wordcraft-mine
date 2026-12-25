@@ -115,7 +115,6 @@ impl App {
         native_menu::NativeMenu::frame(&mut self.menu, &mut self.app, ctx);
         #[cfg(target_os = "macos")]
         if let Some(mtm) = objc2::MainThreadMarker::new() {
-            panels::tie(mtm);
             self.sheets.show(mtm);
         }
         self.pump_file_panels(frame);
@@ -997,6 +996,8 @@ fn main() -> eframe::Result {
     let windowless_in_app = windowless.clone();
     let creator: eframe::AppCreator<'static> = Box::new(move |cc| {
         let ctx = cc.egui_ctx.clone();
+        #[cfg(target_os = "macos")]
+        panels::install(&ctx, dialog_windows.clone());
         let _ = repaint.set(ctx.clone());
         let wake = {
             let ctx = ctx.clone();
