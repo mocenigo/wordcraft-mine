@@ -721,6 +721,7 @@ impl WordApp {
                     .collect();
             }
         }
+        crate::zotero::after_windows(self);
     }
 
     /// Draw window `id` into its [`DocumentWindow`]'s body.
