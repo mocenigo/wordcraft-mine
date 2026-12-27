@@ -322,17 +322,31 @@ pub(crate) fn layout_box(ctx: &mut Ctx, input: BoxInput<'_>) -> BoxLayout {
             Block::Para(p) => {
                 // A paragraph after one whose mark is hidden goes on from that one's last line
                 // (Word, #3986; see `Joint`); one that shows nothing passes the place on.
-                let (mark_hidden, shows_nothing, taken) = Joint::arrive(ctx, &mut joint, (i, p), (width, frames), table, cell_frame);
+                // A cell's fields show the pages the pass before found for its lines: the probe of a
+                // paragraph going on from a shared line sees them too.
+                let paged = in_cell && story == StoryRef::Body && !ctx.cell_pages.is_empty();
+                let (mark_hidden, shows_nothing, taken) = if paged {
+                    crate::table_flow::with_cell_pages(ctx, &path, |ctx| Joint::arrive(ctx, &mut joint, (i, p), (width, frames), table, cell_frame))
+                } else {
+                    Joint::arrive(ctx, &mut joint, (i, p), (width, frames), table, cell_frame)
+                };
                 let p = taken.as_ref().map_or(p, |t| &t.para);
                 let label = ctx.next_label(p);
                 let listed = label.is_some();
-                let mut pl = ctx.para_labelled(p, width, table, &[], 0.0, label.clone());
+                let layout = |ctx: &mut Ctx, width, exclusions: &[para::Exclusion], before, label| {
+                    if paged {
+                        crate::table_flow::with_cell_pages(ctx, &path, |ctx| ctx.para_labelled(p, width, table, exclusions, before, label))
+                    } else {
+                        ctx.para_labelled(p, width, table, exclusions, before, label)
+                    }
+                };
+                let mut pl = layout(ctx, width, &[], 0.0, label.clone());
                 // A text frame (a footer's page number in a frame, say) is placed apart, like a
                 // floating object, and the text after it wraps around it; it takes no room in
                 // the flow.
                 if let Some(fr) = pl.rp.frame.clone().filter(|fr| frames && cell_frame(fr)) {
                     let fw = fr.w.unwrap_or_else(|| natural_width(&pl)).clamp(1.0, 1584.0);
-                    let pf = if (fw - width).abs() > 0.01 { ctx.para_labelled(p, fw, table, &[], 0.0, label) } else { pl };
+                    let pf = if (fw - width).abs() > 0.01 { layout(ctx, fw, &[], 0.0, label) } else { pl };
                     let h = match fr.h {
                         Some(h) if fr.h_exact => h,
                         Some(h) => h.max(pf.height),
@@ -417,7 +431,7 @@ pub(crate) fn layout_box(ctx: &mut Ctx, input: BoxInput<'_>) -> BoxLayout {
                 }
                 let rel = rel_exclusions(&excl, 0.0, y, applied);
                 if !rel.is_empty() {
-                    pl = ctx.para_labelled(p, width, table, &rel, applied, label);
+                    pl = layout(ctx, width, &rel, applied, label);
                 }
                 TakenUp::clear(taken.as_ref(), &mut excl);
                 // Bordered paragraphs: room for their borders, those of a group joined in one box.
@@ -919,9 +933,13 @@ impl Joint {
     /// above it), and the areas it keeps clear of: its first line, this paragraph's text, down to
     /// the bottom of that line only; its later lines, the rest of the shared line (a heading's,
     /// taller than the text going on from it), with the room for its bottom border (Word).
-    pub(crate) fn fit(&self, ctx: &mut Ctx, q: &Paragraph, width: f32, table: Option<&para::CellText>) -> (f32, Vec<WrapArea>) {
+    /// A first line with bidirectional boxes cannot share the preceding line (as in [`Joint::after`]).
+    pub(crate) fn fit(&self, ctx: &mut Ctx, q: &Paragraph, width: f32, table: Option<&para::CellText>) -> Option<(f32, Vec<WrapArea>)> {
         let eq = ctx.eq_count;
         let probe = again(ctx, eq, |ctx| ctx.para_labelled(q, width, table, &[], 0.0, None));
+        if probe.rp.bidi || probe.lines.first().is_some_and(|l| !l.vis.is_empty()) {
+            return None;
+        }
         let (gap, height) = probe.lines.first().map_or((0.0, self.height), |l| ((self.baseline - (l.baseline - l.top)).max(0.0), l.height));
         let rect = Rect::new(self.left, self.top, (self.end - self.left).max(0.0), (gap + height - 0.01).max(0.01));
         let mut areas = vec![(rect, false, None, WrapText::Right, AreaKind::Joint)];
@@ -934,7 +952,7 @@ impl Joint {
         if self.bottom > below {
             areas.push((Rect::new(self.left, below, width.max(0.01), self.bottom - below), true, None, WrapText::BothSides, AreaKind::Joint));
         }
-        (gap, areas)
+        Some((gap, areas))
     }
 
     /// The areas [`Joint::fit`] gave taken out of `excl` again, the paragraph laid out.
@@ -966,8 +984,11 @@ impl Joint {
         para.props.space_before = Some(0.0);
         para.props.space_before_lines = Some(0.0);
         para.props.space_before_auto = Some(false);
-        ctx.joined = Some(Joining::new(para.rev, 0.0));
-        let (gap, areas) = self.fit(ctx, &para, width, table);
+        let outer = ctx.joined.replace(Joining::new(para.rev, 0.0));
+        let Some((gap, areas)) = self.fit(ctx, &para, width, table) else {
+            ctx.joined = outer;
+            return None;
+        };
         Some(TakenUp { joint: self, para, gap, areas })
     }
 }

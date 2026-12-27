@@ -69,7 +69,7 @@ fn route(app: &mut WordApp, name: &str, params: &Value, parent: Option<DialogId>
         // In a window of its own (macOS), Tabs is a page of the Paragraph dialog.
         "paragraph" | "asianTypography" => paragraph::open(app, name, params, parent),
         "tabs" if app.services.paragraph_window => paragraph::open(app, name, params, parent),
-        "tabs" | "borders" | "pageBorders" | "shading" => dialogs_para::open(app, name, params, parent),
+        "paragraphSort" | "tabs" | "borders" | "pageBorders" | "shading" => dialogs_para::open(app, name, params, parent),
         "defineList" | "trackChangesOptions" => dialogs_lists::open(app, name, params, parent),
         "dateTime" | "columns" | "symbol" | "specialCharacters" | "field" | "insertSmartArt" | "changeChartType" | "insertChart" | "chartData"
         | "dropCap" => dialogs_insert::open(app, name, params, parent),
@@ -77,7 +77,7 @@ fn route(app: &mut WordApp, name: &str, params: &Value, parent: Option<DialogId>
         "link" => link::open(app, name, params, parent),
         "bookmark" | "icons" => bookmarks::open(app, name, params, parent),
         "pasteSpecial" => paste_special::open(app, name, params, parent),
-        "renameDocument" | "insertTable" | "watermark" | "fieldCode" | "editFieldCode" | "tableCellMargins" => {
+        "renameDocument" | "insertTable" | "watermark" | "fieldCode" | "editFieldCode" | "tableCellMargins" | "chartTitle" => {
             simple_forms::open(app, name, params, parent)
         }
         "wordCount" | "zoom" => dialogs_view::open(app, name, params, parent),
